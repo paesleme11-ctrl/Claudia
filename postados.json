@@ -181,34 +181,16 @@
     "58204736053": 1795868500.3605406,
     "46769476747": 1795868500.3605406,
     "22193714570": 1795868500.3605406,
-    "23094534705": 1795868500.3605406
+    "23094534705": 1795868500.3605406,
+    "23294797242": 1795897228.906205,
+    "19799027342": 1795897228.906205,
+    "23499138848": 1795897228.906205,
+    "22898190626": 1795897228.906205,
+    "23893660973": 1795897228.906205,
+    "23694692390": 1795897228.906205
   },
-  "last_dispatch": 1795868500.3605406,
+  "last_dispatch": 1795897228.906205,
   "recentes": [
-    {
-      "n": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
-      "t": 1795635323.364098
-    },
-    {
-      "n": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
-      "t": 1795635323.364098
-    },
-    {
-      "n": "SHOTH FEMININO ALFAIATARIA CON CINTO MARRON É BOLSOS ELEGANTES",
-      "t": 1795635323.364098
-    },
-    {
-      "n": "Mini Máquina de Costura Doméstica Multifuncional – 12 Pontos – Compacta e Prática",
-      "t": 1795635323.364098
-    },
-    {
-      "n": "Patins Infantil Sereia 4 Rodas Com Luz De Led Top Patins +Kit Proteção e Sem Kit Proteção Menina Menino Promoção",
-      "t": 1795635323.364098
-    },
-    {
-      "n": "Extrato de Henna Pronto para Uso Desing Sobrancelha Henna Castanho Claro 15g Pigmento Dura Até 24h Na Pele",
-      "t": 1795635323.364098
-    },
     {
       "n": "1/2/3 Forro Antiderrapante Para Gaveta, Geladeira E Guarda Roupas- Transparente 0,6*3M Evita Deslizamento em Superfícies",
       "t": 1795660043.1537814
@@ -472,6 +454,30 @@
     {
       "n": "Adesivo Personalizado 4x4cm - Envio 24 Horas",
       "t": 1795868500.3605406
+    },
+    {
+      "n": "Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banheiro Pia Cozinha Lixeira 40 Sacos por Rolo",
+      "t": 1795897228.906205
+    },
+    {
+      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
+      "t": 1795897228.906205
+    },
+    {
+      "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
+      "t": 1795897228.906205
+    },
+    {
+      "n": "100 Sacolas Plásticas 16X20/20X30/25X35/30X40/40X50 Boca de Palhaço/Alça Vazada Sacola Lembrancinha",
+      "t": 1795897228.906205
+    },
+    {
+      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
+      "t": 1795897228.906205
+    },
+    {
+      "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
+      "t": 1795897228.906205
     }
   ],
   "credito": {
@@ -482,9 +488,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": 0.24000000000000044,
-    "lembrancinhas": 0.24000000000000044,
-    "papelaria-e-personalizados": -0.2999999999999994,
-    "eventos-especiais": -0.17999999999999994
+    "decoracao-de-festas": -0.4399999999999995,
+    "lembrancinhas": 0.5600000000000005,
+    "papelaria-e-personalizados": -0.1999999999999993,
+    "eventos-especiais": 0.08000000000000007
   }
 }
