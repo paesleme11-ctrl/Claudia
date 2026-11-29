@@ -47,7 +47,7 @@
     "22193566084": 1795305327.1859047,
     "58200797547": 1795660043.1537814,
     "22094238842": 1795692551.341942,
-    "20698275228": 1795725138.3288944,
+    "20698275228": 1795994385.2696934,
     "58208432235": 1795034818.511263,
     "58212447764": 1795635323.364098,
     "22598926569": 1795713649.9884887,
@@ -148,11 +148,11 @@
     "22397976540": 1795973660.9977157,
     "20997808988": 1795973660.9977157,
     "58204437244": 1795973660.9977157,
-    "18799207815": 1795725138.3288944,
-    "22494456663": 1795725138.3288944,
-    "21399231257": 1795725138.3288944,
-    "23693984444": 1795725138.3288944,
-    "44269262746": 1795725138.3288944,
+    "18799207815": 1795994385.2696934,
+    "22494456663": 1795994385.2696934,
+    "21399231257": 1795994385.2696934,
+    "23693984444": 1795994385.2696934,
+    "44269262746": 1795994385.2696934,
     "24316708812": 1795749381.023385,
     "43726111956": 1795749381.023385,
     "22994443307": 1795749381.023385,
@@ -195,32 +195,8 @@
     "22798548499": 1795915497.112053,
     "23897985039": 1795915497.112053
   },
-  "last_dispatch": 1795973660.9977157,
+  "last_dispatch": 1795994385.2696934,
   "recentes": [
-    {
-      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "t": 1795725138.3288944
-    },
-    {
-      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
-      "t": 1795725138.3288944
-    },
-    {
-      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
-      "t": 1795725138.3288944
-    },
-    {
-      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
-      "t": 1795725138.3288944
-    },
-    {
-      "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
-      "t": 1795725138.3288944
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1795725138.3288944
-    },
     {
       "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
       "t": 1795749381.023385
@@ -412,6 +388,30 @@
     {
       "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
       "t": 1795973660.9977157
+    },
+    {
+      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
+      "t": 1795994385.2696934
+    },
+    {
+      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
+      "t": 1795994385.2696934
+    },
+    {
+      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
+      "t": 1795994385.2696934
+    },
+    {
+      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
+      "t": 1795994385.2696934
+    },
+    {
+      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
+      "t": 1795994385.2696934
+    },
+    {
+      "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
+      "t": 1795994385.2696934
     }
   ],
   "credito": {
@@ -422,9 +422,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.7999999999999994,
-    "lembrancinhas": 0.20000000000000062,
+    "decoracao-de-festas": -1.4799999999999993,
+    "lembrancinhas": 0.5200000000000007,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -0.3999999999999999
+    "eventos-especiais": -1.14
   }
 }
