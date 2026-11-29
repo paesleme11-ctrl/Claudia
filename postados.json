@@ -187,9 +187,15 @@
     "23499138848": 1795897228.906205,
     "22898190626": 1795897228.906205,
     "23893660973": 1795897228.906205,
-    "23694692390": 1795897228.906205
+    "23694692390": 1795897228.906205,
+    "22893480887": 1795915497.112053,
+    "22498844695": 1795915497.112053,
+    "57010443522": 1795915497.112053,
+    "58218794720": 1795915497.112053,
+    "22798548499": 1795915497.112053,
+    "23897985039": 1795915497.112053
   },
-  "last_dispatch": 1795897228.906205,
+  "last_dispatch": 1795915497.112053,
   "recentes": [
     {
       "n": "1/2/3 Forro Antiderrapante Para Gaveta, Geladeira E Guarda Roupas- Transparente 0,6*3M Evita Deslizamento em Superfícies",
@@ -478,6 +484,30 @@
     {
       "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
       "t": 1795897228.906205
+    },
+    {
+      "n": "50 Mini Balão Bubble 5 Polegadas Topo Bolo Cake 12cm Atacado",
+      "t": 1795915497.112053
+    },
+    {
+      "n": "Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico",
+      "t": 1795915497.112053
+    },
+    {
+      "n": "Kit Chaveiros Gratidão com Coração em Acrílico Espelhado Brinde Lembrancinhas",
+      "t": 1795915497.112053
+    },
+    {
+      "n": "Rolo Bobina Embalagem A Vácuo com Ranhuras para Seladora a Vácuo",
+      "t": 1795915497.112053
+    },
+    {
+      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
+      "t": 1795915497.112053
+    },
+    {
+      "n": "Vestido Musa Suplex Premium Toque Macio Alta Qualidade Envio Imediato",
+      "t": 1795915497.112053
     }
   ],
   "credito": {
@@ -488,9 +518,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.4399999999999995,
-    "lembrancinhas": 0.5600000000000005,
-    "papelaria-e-personalizados": -0.1999999999999993,
-    "eventos-especiais": 0.08000000000000007
+    "decoracao-de-festas": -0.11999999999999944,
+    "lembrancinhas": -0.11999999999999944,
+    "papelaria-e-personalizados": 0.9000000000000008,
+    "eventos-especiais": -0.6599999999999999
   }
 }
