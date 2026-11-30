@@ -158,12 +158,12 @@
     "22994443307": 1796012373.350642,
     "58203832002": 1796012373.350642,
     "58262399646": 1796012373.350642,
-    "22893738408": 1795783584.5321631,
-    "22692169272": 1795783584.5321631,
+    "22893738408": 1796053603.1794798,
+    "22692169272": 1796053603.1794798,
     "22394194479": 1795783584.5321631,
-    "58252895508": 1795783584.5321631,
-    "28757774227": 1795783584.5321631,
-    "23997248551": 1795783584.5321631,
+    "58252895508": 1796053603.1794798,
+    "28757774227": 1796053603.1794798,
+    "23997248551": 1796053603.1794798,
     "58200253216": 1795815577.3139553,
     "18397477770": 1795815577.3139553,
     "21099673727": 1795815577.3139553,
@@ -194,34 +194,11 @@
     "58218794720": 1795915497.112053,
     "22798548499": 1795915497.112053,
     "23897985039": 1795915497.112053,
-    "23695181186": 1796012373.350642
+    "23695181186": 1796012373.350642,
+    "22391603998": 1796053603.1794798
   },
-  "last_dispatch": 1796012373.350642,
+  "last_dispatch": 1796053603.1794798,
   "recentes": [
-    {
-      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "t": 1795783584.5321631
-    },
-    {
-      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
-      "t": 1795783584.5321631
-    },
-    {
-      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
-      "t": 1795783584.5321631
-    },
-    {
-      "n": "Etiqueta Lacre Delivery Oba Sua Encomenda Chegou - Feito Com Carinho - Embalado Com Amor - Ifood - 99 - Keeta",
-      "t": 1795783584.5321631
-    },
-    {
-      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
-      "t": 1795783584.5321631
-    },
-    {
-      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
-      "t": 1795783584.5321631
-    },
     {
       "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
       "t": 1795815577.3139553
@@ -413,6 +390,30 @@
     {
       "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
       "t": 1796012373.350642
+    },
+    {
+      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "t": 1796053603.1794798
+    },
+    {
+      "n": "Etiqueta Lacre Delivery Oba Sua Encomenda Chegou - Feito Com Carinho - Embalado Com Amor - Ifood - 99 - Keeta",
+      "t": 1796053603.1794798
+    },
+    {
+      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
+      "t": 1796053603.1794798
+    },
+    {
+      "n": "Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha presente Páscoa caixa sapato natural delivery",
+      "t": 1796053603.1794798
+    },
+    {
+      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
+      "t": 1796053603.1794798
+    },
+    {
+      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
+      "t": 1796053603.1794798
     }
   ],
   "credito": {
@@ -423,9 +424,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.44923076923076866,
-    "lembrancinhas": -0.4492307692307689,
-    "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -1.2015384615384614
+    "decoracao-de-festas": -0.1292307692307686,
+    "lembrancinhas": -0.12923076923076882,
+    "papelaria-e-personalizados": 1.0999999999999996,
+    "eventos-especiais": -0.9415384615384614
   }
 }
