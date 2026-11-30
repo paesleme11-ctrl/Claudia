@@ -98,7 +98,7 @@
     "22794282269": 1795138002.9011323,
     "19598142136": 1795138002.9011323,
     "22794333667": 1795138002.9011323,
-    "23096150316": 1795749381.023385,
+    "23096150316": 1796012373.350642,
     "58268255011": 1795537519.5613341,
     "20199206047": 1795469567.3328388,
     "21998270875": 1795537519.5613341,
@@ -143,7 +143,7 @@
     "22797545994": 1795469567.3328388,
     "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
-    "8083342653": 1795714246.1887765,
+    "8083342653": 1796012373.350642,
     "23598945466": 1795973660.9977157,
     "22397976540": 1795973660.9977157,
     "20997808988": 1795973660.9977157,
@@ -155,9 +155,9 @@
     "44269262746": 1795994385.2696934,
     "24316708812": 1795749381.023385,
     "43726111956": 1795749381.023385,
-    "22994443307": 1795749381.023385,
-    "58203832002": 1795749381.023385,
-    "58262399646": 1795749381.023385,
+    "22994443307": 1796012373.350642,
+    "58203832002": 1796012373.350642,
+    "58262399646": 1796012373.350642,
     "22893738408": 1795783584.5321631,
     "22692169272": 1795783584.5321631,
     "22394194479": 1795783584.5321631,
@@ -193,34 +193,11 @@
     "57010443522": 1795915497.112053,
     "58218794720": 1795915497.112053,
     "22798548499": 1795915497.112053,
-    "23897985039": 1795915497.112053
+    "23897985039": 1795915497.112053,
+    "23695181186": 1796012373.350642
   },
-  "last_dispatch": 1795994385.2696934,
+  "last_dispatch": 1796012373.350642,
   "recentes": [
-    {
-      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
-      "t": 1795749381.023385
-    },
-    {
-      "n": "Conjunto Especial De Amaciante De Sebo Super Derretido ILSO 150mL (Presente : Almofada De Algodão 40P)",
-      "t": 1795749381.023385
-    },
-    {
-      "n": "Adesivo Osascorte e Cordão Chaveiro para Moto Carro",
-      "t": 1795749381.023385
-    },
-    {
-      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
-      "t": 1795749381.023385
-    },
-    {
-      "n": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
-      "t": 1795749381.023385
-    },
-    {
-      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
-      "t": 1795749381.023385
-    },
     {
       "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
       "t": 1795783584.5321631
@@ -412,6 +389,30 @@
     {
       "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
       "t": 1795994385.2696934
+    },
+    {
+      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
+      "t": 1796012373.350642
+    },
+    {
+      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
+      "t": 1796012373.350642
+    },
+    {
+      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
+      "t": 1796012373.350642
+    },
+    {
+      "n": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
+      "t": 1796012373.350642
+    },
+    {
+      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
+      "t": 1796012373.350642
+    },
+    {
+      "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
+      "t": 1796012373.350642
     }
   ],
   "credito": {
@@ -422,9 +423,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.4799999999999993,
-    "lembrancinhas": 0.5200000000000007,
+    "decoracao-de-festas": -0.44923076923076866,
+    "lembrancinhas": -0.4492307692307689,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -1.14
+    "eventos-especiais": -1.2015384615384614
   }
 }
