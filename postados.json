@@ -144,11 +144,11 @@
     "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
     "8083342653": 1796012373.350642,
-    "23598945466": 1795973660.9977157,
+    "23598945466": 1796263211.9193704,
     "22397976540": 1795973660.9977157,
-    "20997808988": 1795973660.9977157,
-    "58204437244": 1795973660.9977157,
-    "18799207815": 1795994385.2696934,
+    "20997808988": 1796263211.9193704,
+    "58204437244": 1796263211.9193704,
+    "18799207815": 1796263211.9193704,
     "22494456663": 1795994385.2696934,
     "21399231257": 1795994385.2696934,
     "23693984444": 1795994385.2696934,
@@ -165,7 +165,7 @@
     "28757774227": 1796053603.1794798,
     "23997248551": 1796053603.1794798,
     "58200253216": 1796180744.111542,
-    "18397477770": 1795815577.3139553,
+    "18397477770": 1796263211.9193704,
     "21099673727": 1795815577.3139553,
     "58203664210": 1795815577.3139553,
     "51815976773": 1795815577.3139553,
@@ -195,58 +195,11 @@
     "22798548499": 1795915497.112053,
     "23897985039": 1795915497.112053,
     "23695181186": 1796012373.350642,
-    "22391603998": 1796053603.1794798
+    "22391603998": 1796053603.1794798,
+    "58209958209": 1796263211.9193704
   },
-  "last_dispatch": 1796180744.111542,
+  "last_dispatch": 1796263211.9193704,
   "recentes": [
-    {
-      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "t": 1795973660.9977157
-    },
-    {
-      "n": "ADESIVO TRANSPARENTE PERSONALIZADO COM SUA LOGO | VINIL À PROVA D’ÁGUA | ETIQUETA ADESIVA PREMIUM + BRINDE",
-      "t": 1795973660.9977157
-    },
-    {
-      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
-      "t": 1795973660.9977157
-    },
-    {
-      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
-      "t": 1795973660.9977157
-    },
-    {
-      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
-      "t": 1795973660.9977157
-    },
-    {
-      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
-      "t": 1795973660.9977157
-    },
-    {
-      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
-      "t": 1795994385.2696934
-    },
-    {
-      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
-      "t": 1795994385.2696934
-    },
-    {
-      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
-      "t": 1795994385.2696934
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1795994385.2696934
-    },
-    {
-      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "t": 1795994385.2696934
-    },
-    {
-      "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
-      "t": 1795994385.2696934
-    },
     {
       "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
       "t": 1796012373.350642
@@ -318,6 +271,30 @@
     {
       "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
       "t": 1796180744.111542
+    },
+    {
+      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
+      "t": 1796263211.9193704
+    },
+    {
+      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
+      "t": 1796263211.9193704
+    },
+    {
+      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
+      "t": 1796263211.9193704
+    },
+    {
+      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
+      "t": 1796263211.9193704
+    },
+    {
+      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
+      "t": 1796263211.9193704
+    },
+    {
+      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
+      "t": 1796263211.9193704
     }
   ],
   "credito": {
@@ -328,9 +305,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": 0.19076923076923147,
-    "lembrancinhas": 0.19076923076923125,
-    "papelaria-e-personalizados": 0.19999999999999973,
-    "eventos-especiais": -0.6815384615384614
+    "decoracao-de-festas": -0.48923076923076847,
+    "lembrancinhas": 0.5107692307692313,
+    "papelaria-e-personalizados": 0.2999999999999998,
+    "eventos-especiais": -0.4215384615384614
   }
 }
