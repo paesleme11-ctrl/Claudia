@@ -155,12 +155,12 @@
     "44269262746": 1796391956.0795825,
     "24316708812": 1796180744.111542,
     "43726111956": 1795749381.023385,
-    "22994443307": 1796012373.350642,
+    "22994443307": 1796471084.4879844,
     "58203832002": 1796012373.350642,
-    "58262399646": 1796012373.350642,
-    "22893738408": 1796053603.1794798,
+    "58262399646": 1796471084.4879844,
+    "22893738408": 1796471084.4879844,
     "22692169272": 1796353185.2693806,
-    "22394194479": 1796180744.111542,
+    "22394194479": 1796471084.4879844,
     "58252895508": 1796053603.1794798,
     "28757774227": 1796420406.413669,
     "23997248551": 1796391956.0795825,
@@ -169,12 +169,12 @@
     "21099673727": 1796439905.4875343,
     "58203664210": 1796420406.413669,
     "51815976773": 1796439905.4875343,
-    "21697748986": 1796180744.111542,
+    "21697748986": 1796471084.4879844,
     "19999604888": 1795836624.031979,
     "58210833588": 1795836624.031979,
     "58254264214": 1795836624.031979,
     "22594240741": 1796391956.0795825,
-    "55455746179": 1796180744.111542,
+    "55455746179": 1796471084.4879844,
     "23992747038": 1796420406.413669,
     "40284503884": 1795868500.3605406,
     "22297280557": 1796180744.111542,
@@ -202,32 +202,8 @@
     "58216299411": 1796420406.413669,
     "23993635892": 1796439905.4875343
   },
-  "last_dispatch": 1796439905.4875343,
+  "last_dispatch": 1796471084.4879844,
   "recentes": [
-    {
-      "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-      "t": 1796180744.111542
-    },
-    {
-      "n": "Tênis Infantil Bebê Batizado Menino Recém Nascido Confortável Benne Kids Promoção Envio Rápido",
-      "t": 1796180744.111542
-    },
-    {
-      "n": "Conjunto Especial De Amaciante De Sebo Super Derretido ILSO 150mL (Presente : Almofada De Algodão 40P)",
-      "t": 1796180744.111542
-    },
-    {
-      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
-      "t": 1796180744.111542
-    },
-    {
-      "n": "Etiquetas Adesivas de Temperos e Condimentos 67 Unidades Adesivo Vinil Prova D´Água",
-      "t": 1796180744.111542
-    },
-    {
-      "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
-      "t": 1796180744.111542
-    },
     {
       "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
       "t": 1796263211.9193704
@@ -347,6 +323,30 @@
     {
       "n": "Adesivo Personalizado 4x4cm - Envio 24 Horas",
       "t": 1796439905.4875343
+    },
+    {
+      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "t": 1796471084.4879844
+    },
+    {
+      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
+      "t": 1796471084.4879844
+    },
+    {
+      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
+      "t": 1796471084.4879844
+    },
+    {
+      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
+      "t": 1796471084.4879844
+    },
+    {
+      "n": "Etiquetas Adesivas de Temperos e Condimentos 67 Unidades Adesivo Vinil Prova D´Água",
+      "t": 1796471084.4879844
+    },
+    {
+      "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
+      "t": 1796471084.4879844
     }
   ],
   "credito": {
@@ -357,9 +357,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.20923076923076822,
-    "lembrancinhas": -0.20923076923076844,
-    "papelaria-e-personalizados": -0.2999999999999998,
-    "eventos-especiais": 0.6184615384615386
+    "decoracao-de-festas": 0.11076923076923184,
+    "lembrancinhas": 0.11076923076923162,
+    "papelaria-e-personalizados": -0.19999999999999973,
+    "eventos-especiais": -0.12153846153846137
   }
 }
