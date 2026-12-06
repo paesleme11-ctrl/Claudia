@@ -144,10 +144,10 @@
     "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
     "8083342653": 1796353185.2693806,
-    "23598945466": 1796263211.9193704,
+    "23598945466": 1796579064.5055127,
     "22397976540": 1796391956.0795825,
     "20997808988": 1796263211.9193704,
-    "58204437244": 1796263211.9193704,
+    "58204437244": 1796579064.5055127,
     "18799207815": 1796263211.9193704,
     "22494456663": 1796353185.2693806,
     "21399231257": 1796353185.2693806,
@@ -165,7 +165,7 @@
     "28757774227": 1796420406.413669,
     "23997248551": 1796391956.0795825,
     "58200253216": 1796499066.8754373,
-    "18397477770": 1796263211.9193704,
+    "18397477770": 1796579064.5055127,
     "21099673727": 1796439905.4875343,
     "58203664210": 1796420406.413669,
     "51815976773": 1796439905.4875343,
@@ -189,46 +189,23 @@
     "23893660973": 1796499066.8754373,
     "23694692390": 1796499066.8754373,
     "22893480887": 1795915497.112053,
-    "22498844695": 1795915497.112053,
+    "22498844695": 1796579064.5055127,
     "57010443522": 1795915497.112053,
     "58218794720": 1796519700.208823,
     "22798548499": 1796519700.208823,
     "23897985039": 1795915497.112053,
     "23695181186": 1796519700.208823,
     "22391603998": 1796053603.1794798,
-    "58209958209": 1796263211.9193704,
+    "58209958209": 1796579064.5055127,
     "48953210289": 1796353185.2693806,
     "42508384555": 1796391956.0795825,
     "58216299411": 1796420406.413669,
     "23993635892": 1796439905.4875343,
-    "23392676801": 1796499066.8754373
+    "23392676801": 1796499066.8754373,
+    "20298320431": 1796579064.5055127
   },
-  "last_dispatch": 1796519700.208823,
+  "last_dispatch": 1796579064.5055127,
   "recentes": [
-    {
-      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
-      "t": 1796263211.9193704
-    },
-    {
-      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
-      "t": 1796263211.9193704
-    },
-    {
-      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
-      "t": 1796263211.9193704
-    },
-    {
-      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
-      "t": 1796263211.9193704
-    },
-    {
-      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
-      "t": 1796263211.9193704
-    },
-    {
-      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
-      "t": 1796263211.9193704
-    },
     {
       "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
       "t": 1796353185.2693806
@@ -396,6 +373,30 @@
     {
       "n": "Cards Futebol Brasileirão 2026 Pacotes Fechado OL Kits com 24, 48,100 ou 200 Unidades Cartas Surpresa Festa Infantil",
       "t": 1796519700.208823
+    },
+    {
+      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
+      "t": 1796579064.5055127
+    },
+    {
+      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
+      "t": 1796579064.5055127
+    },
+    {
+      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
+      "t": 1796579064.5055127
+    },
+    {
+      "n": "Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico",
+      "t": 1796579064.5055127
+    },
+    {
+      "n": "Tônico Rapunzel 250ml Lola Cosmetics Crescimento e Força dos Fios",
+      "t": 1796579064.5055127
+    },
+    {
+      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
+      "t": 1796579064.5055127
     }
   ],
   "credito": {
@@ -406,9 +407,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.24923076923076803,
-    "lembrancinhas": -0.24923076923076826,
-    "papelaria-e-personalizados": 1.0000000000000004,
-    "eventos-especiais": -0.6015384615384614
+    "decoracao-de-festas": -0.929230769230768,
+    "lembrancinhas": 0.0707692307692318,
+    "papelaria-e-personalizados": 1.1000000000000005,
+    "eventos-especiais": -0.34153846153846135
   }
 }
