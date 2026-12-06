@@ -178,23 +178,23 @@
     "23992747038": 1796420406.413669,
     "40284503884": 1795868500.3605406,
     "22297280557": 1796180744.111542,
-    "58204736053": 1795868500.3605406,
+    "58204736053": 1796519700.208823,
     "46769476747": 1795868500.3605406,
     "22193714570": 1796439905.4875343,
     "23094534705": 1796439905.4875343,
     "23294797242": 1795897228.906205,
-    "19799027342": 1795897228.906205,
-    "23499138848": 1795897228.906205,
+    "19799027342": 1796519700.208823,
+    "23499138848": 1796519700.208823,
     "22898190626": 1795897228.906205,
     "23893660973": 1796499066.8754373,
     "23694692390": 1796499066.8754373,
     "22893480887": 1795915497.112053,
     "22498844695": 1795915497.112053,
     "57010443522": 1795915497.112053,
-    "58218794720": 1795915497.112053,
-    "22798548499": 1795915497.112053,
+    "58218794720": 1796519700.208823,
+    "22798548499": 1796519700.208823,
     "23897985039": 1795915497.112053,
-    "23695181186": 1796012373.350642,
+    "23695181186": 1796519700.208823,
     "22391603998": 1796053603.1794798,
     "58209958209": 1796263211.9193704,
     "48953210289": 1796353185.2693806,
@@ -203,7 +203,7 @@
     "23993635892": 1796439905.4875343,
     "23392676801": 1796499066.8754373
   },
-  "last_dispatch": 1796499066.8754373,
+  "last_dispatch": 1796519700.208823,
   "recentes": [
     {
       "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
@@ -372,6 +372,30 @@
     {
       "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
       "t": 1796499066.8754373
+    },
+    {
+      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
+      "t": 1796519700.208823
+    },
+    {
+      "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
+      "t": 1796519700.208823
+    },
+    {
+      "n": "Rolo Bobina Embalagem A Vácuo com Ranhuras para Seladora a Vácuo",
+      "t": 1796519700.208823
+    },
+    {
+      "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
+      "t": 1796519700.208823
+    },
+    {
+      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
+      "t": 1796519700.208823
+    },
+    {
+      "n": "Cards Futebol Brasileirão 2026 Pacotes Fechado OL Kits com 24, 48,100 ou 200 Unidades Cartas Surpresa Festa Infantil",
+      "t": 1796519700.208823
     }
   ],
   "credito": {
@@ -382,9 +406,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.5692307692307681,
-    "lembrancinhas": 0.4307692307692317,
-    "papelaria-e-personalizados": -0.09999999999999964,
-    "eventos-especiais": 0.13846153846153864
+    "decoracao-de-festas": -0.24923076923076803,
+    "lembrancinhas": -0.24923076923076826,
+    "papelaria-e-personalizados": 1.0000000000000004,
+    "eventos-especiais": -0.6015384615384614
   }
 }
