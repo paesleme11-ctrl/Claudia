@@ -130,7 +130,7 @@
     "25320920885": 1795263982.34942,
     "23193574821": 1795712491.1728003,
     "19697980846": 1795713649.9884887,
-    "22394343234": 1796391956.0795825,
+    "22394343234": 1796660155.1202512,
     "22392992790": 1795692551.341942,
     "50205584073": 1795713649.9884887,
     "18499853587": 1795357620.6813223,
@@ -149,10 +149,10 @@
     "20997808988": 1796600354.9402301,
     "58204437244": 1796579064.5055127,
     "18799207815": 1796600354.9402301,
-    "22494456663": 1796353185.2693806,
+    "22494456663": 1796660155.1202512,
     "21399231257": 1796618196.5627484,
     "23693984444": 1796420406.413669,
-    "44269262746": 1796391956.0795825,
+    "44269262746": 1796660155.1202512,
     "24316708812": 1796618196.5627484,
     "43726111956": 1795749381.023385,
     "22994443307": 1796471084.4879844,
@@ -163,7 +163,7 @@
     "22394194479": 1796471084.4879844,
     "58252895508": 1796053603.1794798,
     "28757774227": 1796420406.413669,
-    "23997248551": 1796391956.0795825,
+    "23997248551": 1796660155.1202512,
     "58200253216": 1796499066.8754373,
     "18397477770": 1796579064.5055127,
     "21099673727": 1796439905.4875343,
@@ -195,10 +195,10 @@
     "22798548499": 1796519700.208823,
     "23897985039": 1795915497.112053,
     "23695181186": 1796519700.208823,
-    "22391603998": 1796053603.1794798,
+    "22391603998": 1796660155.1202512,
     "58209958209": 1796579064.5055127,
     "48953210289": 1796618196.5627484,
-    "42508384555": 1796391956.0795825,
+    "42508384555": 1796660155.1202512,
     "58216299411": 1796420406.413669,
     "23993635892": 1796439905.4875343,
     "23392676801": 1796499066.8754373,
@@ -206,32 +206,8 @@
     "23994061112": 1796600354.9402301,
     "45018389883": 1796600354.9402301
   },
-  "last_dispatch": 1796618196.5627484,
+  "last_dispatch": 1796660155.1202512,
   "recentes": [
-    {
-      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "t": 1796391956.0795825
-    },
-    {
-      "n": "ADESIVO TRANSPARENTE PERSONALIZADO COM SUA LOGO | VINIL À PROVA D’ÁGUA | ETIQUETA ADESIVA PREMIUM + BRINDE",
-      "t": 1796391956.0795825
-    },
-    {
-      "n": "Vestido Barrado Manga Infantil Menina Estampado Casual Festa Luxo 4 a 12 Anos",
-      "t": 1796391956.0795825
-    },
-    {
-      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
-      "t": 1796391956.0795825
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1796391956.0795825
-    },
-    {
-      "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
-      "t": 1796391956.0795825
-    },
     {
       "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
       "t": 1796420406.413669
@@ -423,6 +399,30 @@
     {
       "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
       "t": 1796618196.5627484
+    },
+    {
+      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
+      "t": 1796660155.1202512
+    },
+    {
+      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
+      "t": 1796660155.1202512
+    },
+    {
+      "n": "Vestido Barrado Manga Infantil Menina Estampado Casual Festa Luxo 4 a 12 Anos",
+      "t": 1796660155.1202512
+    },
+    {
+      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
+      "t": 1796660155.1202512
+    },
+    {
+      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
+      "t": 1796660155.1202512
+    },
+    {
+      "n": "Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha presente Páscoa caixa sapato natural delivery",
+      "t": 1796660155.1202512
     }
   ],
   "credito": {
@@ -433,9 +433,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.5784615384615373,
-    "lembrancinhas": 0.4215384615384623,
-    "papelaria-e-personalizados": 0.20000000000000062,
-    "eventos-especiais": -0.14307692307692288
+    "decoracao-de-festas": -0.2584615384615372,
+    "lembrancinhas": -0.25846153846153763,
+    "papelaria-e-personalizados": 0.3000000000000007,
+    "eventos-especiais": 0.11692307692307713
   }
 }
