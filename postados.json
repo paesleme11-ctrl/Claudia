@@ -155,7 +155,7 @@
     "44269262746": 1796660155.1202512,
     "24316708812": 1796618196.5627484,
     "43726111956": 1795749381.023385,
-    "22994443307": 1796471084.4879844,
+    "22994443307": 1796828848.478295,
     "58203832002": 1796012373.350642,
     "58262399646": 1796471084.4879844,
     "22893738408": 1796783082.269695,
@@ -167,8 +167,8 @@
     "58200253216": 1796499066.8754373,
     "18397477770": 1796579064.5055127,
     "21099673727": 1796783082.269695,
-    "58203664210": 1796420406.413669,
-    "51815976773": 1796439905.4875343,
+    "58203664210": 1796828848.478295,
+    "51815976773": 1796828848.478295,
     "21697748986": 1796748886.7649772,
     "19999604888": 1795836624.031979,
     "58210833588": 1796499066.8754373,
@@ -176,14 +176,14 @@
     "22594240741": 1796748886.7649772,
     "55455746179": 1796748886.7649772,
     "23992747038": 1796783082.269695,
-    "40284503884": 1795868500.3605406,
+    "40284503884": 1796828848.478295,
     "22297280557": 1796748886.7649772,
     "58204736053": 1796519700.208823,
     "46769476747": 1795868500.3605406,
-    "22193714570": 1796439905.4875343,
+    "22193714570": 1796828848.478295,
     "23094534705": 1796439905.4875343,
     "23294797242": 1796600354.9402301,
-    "19799027342": 1796519700.208823,
+    "19799027342": 1796828848.478295,
     "23499138848": 1796519700.208823,
     "22898190626": 1795897228.906205,
     "23893660973": 1796499066.8754373,
@@ -206,7 +206,7 @@
     "23994061112": 1796600354.9402301,
     "45018389883": 1796600354.9402301
   },
-  "last_dispatch": 1796783082.269695,
+  "last_dispatch": 1796828848.478295,
   "recentes": [
     {
       "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
@@ -351,6 +351,30 @@
     {
       "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
       "t": 1796783082.269695
+    },
+    {
+      "n": "Painel de Festa Retangular Fundo Com Emenda Natal Cenário Tecido Decoração Natalina Fundo Fotográfico",
+      "t": 1796828848.478295
+    },
+    {
+      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
+      "t": 1796828848.478295
+    },
+    {
+      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
+      "t": 1796828848.478295
+    },
+    {
+      "n": "100 Unidades de Saco Plástico Sem Aba Adesiva Transparente Resistente Premium Polipropileno",
+      "t": 1796828848.478295
+    },
+    {
+      "n": "Porta Ampolas - Proteção Reforçada e Portátil Segura + Brinde Tirze",
+      "t": 1796828848.478295
+    },
+    {
+      "n": "Adesivo Personalizado Vinil Transparente Resistente à Água Etiqueta Personalizada",
+      "t": 1796828848.478295
     }
   ],
   "credito": {
@@ -361,9 +385,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": 0.38153846153846294,
-    "lembrancinhas": 0.3815384615384625,
-    "papelaria-e-personalizados": -0.4999999999999991,
-    "eventos-especiais": -0.36307692307692285
+    "decoracao-de-festas": -0.298461538461537,
+    "lembrancinhas": -0.29846153846153745,
+    "papelaria-e-personalizados": 0.600000000000001,
+    "eventos-especiais": -0.10307692307692284
   }
 }
