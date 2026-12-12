@@ -138,20 +138,20 @@
     "43232380242": 1795380392.9736474,
     "22697383155": 1795380392.9736474,
     "58250219337": 1795380392.9736474,
-    "23898566928": 1796748886.7649772,
+    "23898566928": 1797106002.0460608,
     "23197685907": 1795712491.1728003,
     "22797545994": 1795469567.3328388,
     "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
     "8083342653": 1796940955.130424,
     "23598945466": 1797049838.4074128,
-    "22397976540": 1796748886.7649772,
+    "22397976540": 1797106002.0460608,
     "20997808988": 1796989074.8817086,
     "58204437244": 1796940955.130424,
     "18799207815": 1796989074.8817086,
     "22494456663": 1797049838.4074128,
     "21399231257": 1796989074.8817086,
-    "23693984444": 1796783082.269695,
+    "23693984444": 1797106002.0460608,
     "44269262746": 1796940955.130424,
     "24316708812": 1797049838.4074128,
     "43726111956": 1797049838.4074128,
@@ -162,8 +162,8 @@
     "22692169272": 1796940955.130424,
     "22394194479": 1796783082.269695,
     "58252895508": 1796053603.1794798,
-    "28757774227": 1796783082.269695,
-    "23997248551": 1796660155.1202512,
+    "28757774227": 1797106002.0460608,
+    "23997248551": 1797106002.0460608,
     "58200253216": 1796499066.8754373,
     "18397477770": 1796579064.5055127,
     "21099673727": 1797049838.4074128,
@@ -194,7 +194,7 @@
     "58218794720": 1796519700.208823,
     "22798548499": 1796519700.208823,
     "23897985039": 1795915497.112053,
-    "23695181186": 1796519700.208823,
+    "23695181186": 1797106002.0460608,
     "22391603998": 1796660155.1202512,
     "58209958209": 1796989074.8817086,
     "48953210289": 1796940955.130424,
@@ -207,32 +207,8 @@
     "45018389883": 1796600354.9402301,
     "58267614753": 1796989074.8817086
   },
-  "last_dispatch": 1797049838.4074128,
+  "last_dispatch": 1797106002.0460608,
   "recentes": [
-    {
-      "n": "Painel de Festa Retangular Fundo Com Emenda Natal Cenário Tecido Decoração Natalina Fundo Fotográfico",
-      "t": 1796828848.478295
-    },
-    {
-      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
-      "t": 1796828848.478295
-    },
-    {
-      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
-      "t": 1796828848.478295
-    },
-    {
-      "n": "100 Unidades de Saco Plástico Sem Aba Adesiva Transparente Resistente Premium Polipropileno",
-      "t": 1796828848.478295
-    },
-    {
-      "n": "Porta Ampolas - Proteção Reforçada e Portátil Segura + Brinde Tirze",
-      "t": 1796828848.478295
-    },
-    {
-      "n": "Adesivo Personalizado Vinil Transparente Resistente à Água Etiqueta Personalizada",
-      "t": 1796828848.478295
-    },
     {
       "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
       "t": 1796940955.130424
@@ -304,6 +280,30 @@
     {
       "n": "Adesivo Osascorte e Cordão Chaveiro para Moto Carro",
       "t": 1797049838.4074128
+    },
+    {
+      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
+      "t": 1797106002.0460608
+    },
+    {
+      "n": "ADESIVO TRANSPARENTE PERSONALIZADO COM SUA LOGO | VINIL À PROVA D’ÁGUA | ETIQUETA ADESIVA PREMIUM + BRINDE",
+      "t": 1797106002.0460608
+    },
+    {
+      "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
+      "t": 1797106002.0460608
+    },
+    {
+      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
+      "t": 1797106002.0460608
+    },
+    {
+      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
+      "t": 1797106002.0460608
+    },
+    {
+      "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
+      "t": 1797106002.0460608
     }
   ],
   "credito": {
@@ -314,9 +314,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.3384615384615368,
-    "lembrancinhas": 0.6615384615384627,
-    "papelaria-e-personalizados": -0.09999999999999876,
-    "eventos-especiais": -0.3230769230769228
+    "decoracao-de-festas": -0.018461538461536753,
+    "lembrancinhas": -0.018461538461537197,
+    "papelaria-e-personalizados": 1.3322676295501878e-15,
+    "eventos-especiais": -0.06307692307692281
   }
 }
