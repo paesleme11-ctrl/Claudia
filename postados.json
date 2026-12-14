@@ -98,7 +98,7 @@
     "22794282269": 1795138002.9011323,
     "19598142136": 1795138002.9011323,
     "22794333667": 1795138002.9011323,
-    "23096150316": 1796940955.130424,
+    "23096150316": 1797206927.989334,
     "58268255011": 1795537519.5613341,
     "20199206047": 1795469567.3328388,
     "21998270875": 1795537519.5613341,
@@ -143,11 +143,11 @@
     "22797545994": 1795469567.3328388,
     "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
-    "8083342653": 1796940955.130424,
+    "8083342653": 1797206927.989334,
     "23598945466": 1797049838.4074128,
     "22397976540": 1797106002.0460608,
     "20997808988": 1796989074.8817086,
-    "58204437244": 1796940955.130424,
+    "58204437244": 1797206927.989334,
     "18799207815": 1796989074.8817086,
     "22494456663": 1797049838.4074128,
     "21399231257": 1796989074.8817086,
@@ -155,7 +155,7 @@
     "44269262746": 1796940955.130424,
     "24316708812": 1797049838.4074128,
     "43726111956": 1797049838.4074128,
-    "22994443307": 1796828848.478295,
+    "22994443307": 1797206927.989334,
     "58203832002": 1796012373.350642,
     "58262399646": 1796471084.4879844,
     "22893738408": 1796783082.269695,
@@ -176,7 +176,7 @@
     "22594240741": 1796748886.7649772,
     "55455746179": 1796748886.7649772,
     "23992747038": 1796783082.269695,
-    "40284503884": 1796828848.478295,
+    "40284503884": 1797206927.989334,
     "22297280557": 1796748886.7649772,
     "58204736053": 1796519700.208823,
     "46769476747": 1795868500.3605406,
@@ -197,7 +197,7 @@
     "23695181186": 1797106002.0460608,
     "22391603998": 1796660155.1202512,
     "58209958209": 1796989074.8817086,
-    "48953210289": 1796940955.130424,
+    "48953210289": 1797206927.989334,
     "42508384555": 1796660155.1202512,
     "58216299411": 1796420406.413669,
     "23993635892": 1796439905.4875343,
@@ -207,32 +207,8 @@
     "45018389883": 1796600354.9402301,
     "58267614753": 1796989074.8817086
   },
-  "last_dispatch": 1797106002.0460608,
+  "last_dispatch": 1797206927.989334,
   "recentes": [
-    {
-      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
-      "t": 1796940955.130424
-    },
-    {
-      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
-      "t": 1796940955.130424
-    },
-    {
-      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
-      "t": 1796940955.130424
-    },
-    {
-      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
-      "t": 1796940955.130424
-    },
-    {
-      "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
-      "t": 1796940955.130424
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1796940955.130424
-    },
     {
       "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
       "t": 1796989074.8817086
@@ -304,6 +280,30 @@
     {
       "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
       "t": 1797106002.0460608
+    },
+    {
+      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
+      "t": 1797206927.989334
+    },
+    {
+      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
+      "t": 1797206927.989334
+    },
+    {
+      "n": "Painel de Festa Retangular Fundo Com Emenda Natal Cenário Tecido Decoração Natalina Fundo Fotográfico",
+      "t": 1797206927.989334
+    },
+    {
+      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
+      "t": 1797206927.989334
+    },
+    {
+      "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
+      "t": 1797206927.989334
+    },
+    {
+      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
+      "t": 1797206927.989334
     }
   ],
   "credito": {
@@ -314,9 +314,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.018461538461536753,
-    "lembrancinhas": -0.018461538461537197,
-    "papelaria-e-personalizados": 1.3322676295501878e-15,
-    "eventos-especiais": -0.06307692307692281
+    "decoracao-de-festas": -0.6984615384615367,
+    "lembrancinhas": 0.30153846153846287,
+    "papelaria-e-personalizados": 0.10000000000000142,
+    "eventos-especiais": 0.1969230769230772
   }
 }
