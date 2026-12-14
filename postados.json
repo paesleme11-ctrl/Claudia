@@ -148,18 +148,18 @@
     "22397976540": 1797106002.0460608,
     "20997808988": 1796989074.8817086,
     "58204437244": 1797206927.989334,
-    "18799207815": 1796989074.8817086,
+    "18799207815": 1797258759.39628,
     "22494456663": 1797049838.4074128,
-    "21399231257": 1796989074.8817086,
+    "21399231257": 1797258759.39628,
     "23693984444": 1797106002.0460608,
     "44269262746": 1796940955.130424,
     "24316708812": 1797049838.4074128,
     "43726111956": 1797049838.4074128,
     "22994443307": 1797206927.989334,
-    "58203832002": 1796012373.350642,
+    "58203832002": 1797258759.39628,
     "58262399646": 1796471084.4879844,
     "22893738408": 1796783082.269695,
-    "22692169272": 1796940955.130424,
+    "22692169272": 1797258759.39628,
     "22394194479": 1796783082.269695,
     "58252895508": 1796053603.1794798,
     "28757774227": 1797106002.0460608,
@@ -170,7 +170,7 @@
     "58203664210": 1796828848.478295,
     "51815976773": 1796828848.478295,
     "21697748986": 1796748886.7649772,
-    "19999604888": 1795836624.031979,
+    "19999604888": 1797258759.39628,
     "58210833588": 1796499066.8754373,
     "58254264214": 1796499066.8754373,
     "22594240741": 1796748886.7649772,
@@ -205,34 +205,11 @@
     "20298320431": 1796579064.5055127,
     "23994061112": 1796600354.9402301,
     "45018389883": 1796600354.9402301,
-    "58267614753": 1796989074.8817086
+    "58267614753": 1796989074.8817086,
+    "22899435597": 1797258759.39628
   },
-  "last_dispatch": 1797206927.989334,
+  "last_dispatch": 1797258759.39628,
   "recentes": [
-    {
-      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "t": 1796989074.8817086
-    },
-    {
-      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
-      "t": 1796989074.8817086
-    },
-    {
-      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
-      "t": 1796989074.8817086
-    },
-    {
-      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
-      "t": 1796989074.8817086
-    },
-    {
-      "n": "Anjo de Natal decorativo - Com ou Sem Vela LED - Decoração Natalina - Presente - Batizado - Anjo da Guarda - Réveillon",
-      "t": 1796989074.8817086
-    },
-    {
-      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
-      "t": 1796989074.8817086
-    },
     {
       "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
       "t": 1797049838.4074128
@@ -304,6 +281,30 @@
     {
       "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
       "t": 1797206927.989334
+    },
+    {
+      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
+      "t": 1797258759.39628
+    },
+    {
+      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
+      "t": 1797258759.39628
+    },
+    {
+      "n": "topo topper de bolo  os rosas",
+      "t": 1797258759.39628
+    },
+    {
+      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
+      "t": 1797258759.39628
+    },
+    {
+      "n": "Laços Mágicos Para Presente kit 50 P/M/G Filete Dourado Diversas Cores",
+      "t": 1797258759.39628
+    },
+    {
+      "n": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
+      "t": 1797258759.39628
     }
   ],
   "credito": {
@@ -314,9 +315,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.6984615384615367,
-    "lembrancinhas": 0.30153846153846287,
-    "papelaria-e-personalizados": 0.10000000000000142,
-    "eventos-especiais": 0.1969230769230772
+    "decoracao-de-festas": -0.37846153846153663,
+    "lembrancinhas": -0.3784615384615371,
+    "papelaria-e-personalizados": 0.2000000000000015,
+    "eventos-especiais": 0.4569230769230772
   }
 }
