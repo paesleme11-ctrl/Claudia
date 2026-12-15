@@ -47,7 +47,7 @@
     "22193566084": 1795305327.1859047,
     "58200797547": 1795660043.1537814,
     "22094238842": 1795692551.341942,
-    "20698275228": 1797049838.4074128,
+    "20698275228": 1797334895.1692598,
     "58208432235": 1795034818.511263,
     "58212447764": 1795635323.364098,
     "22598926569": 1795713649.9884887,
@@ -146,14 +146,14 @@
     "8083342653": 1797206927.989334,
     "23598945466": 1797049838.4074128,
     "22397976540": 1797106002.0460608,
-    "20997808988": 1796989074.8817086,
+    "20997808988": 1797334895.1692598,
     "58204437244": 1797206927.989334,
     "18799207815": 1797258759.39628,
-    "22494456663": 1797049838.4074128,
+    "22494456663": 1797334895.1692598,
     "21399231257": 1797258759.39628,
     "23693984444": 1797106002.0460608,
-    "44269262746": 1796940955.130424,
-    "24316708812": 1797049838.4074128,
+    "44269262746": 1797334895.1692598,
+    "24316708812": 1797334895.1692598,
     "43726111956": 1797049838.4074128,
     "22994443307": 1797206927.989334,
     "58203832002": 1797258759.39628,
@@ -205,35 +205,11 @@
     "20298320431": 1796579064.5055127,
     "23994061112": 1796600354.9402301,
     "45018389883": 1796600354.9402301,
-    "58267614753": 1796989074.8817086,
+    "58267614753": 1797334895.1692598,
     "22899435597": 1797258759.39628
   },
-  "last_dispatch": 1797258759.39628,
+  "last_dispatch": 1797334895.1692598,
   "recentes": [
-    {
-      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "t": 1797049838.4074128
-    },
-    {
-      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
-      "t": 1797049838.4074128
-    },
-    {
-      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
-      "t": 1797049838.4074128
-    },
-    {
-      "n": "Conjunto Especial De Amaciante De Sebo Super Derretido ILSO 150mL (Presente : Almofada De Algodão 40P)",
-      "t": 1797049838.4074128
-    },
-    {
-      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
-      "t": 1797049838.4074128
-    },
-    {
-      "n": "Adesivo Osascorte e Cordão Chaveiro para Moto Carro",
-      "t": 1797049838.4074128
-    },
     {
       "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
       "t": 1797106002.0460608
@@ -305,6 +281,30 @@
     {
       "n": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
       "t": 1797258759.39628
+    },
+    {
+      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
+      "t": 1797334895.1692598
+    },
+    {
+      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
+      "t": 1797334895.1692598
+    },
+    {
+      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
+      "t": 1797334895.1692598
+    },
+    {
+      "n": "Anjo de Natal decorativo - Com ou Sem Vela LED - Decoração Natalina - Presente - Batizado - Anjo da Guarda",
+      "t": 1797334895.1692598
+    },
+    {
+      "n": "ILSO Super Melting Sebum Softener 150mL Special Set (Special Gift: Cotton Pad 40P)",
+      "t": 1797334895.1692598
+    },
+    {
+      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
+      "t": 1797334895.1692598
     }
   ],
   "credito": {
@@ -315,9 +315,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.37846153846153663,
-    "lembrancinhas": -0.3784615384615371,
-    "papelaria-e-personalizados": 0.2000000000000015,
-    "eventos-especiais": 0.4569230769230772
+    "decoracao-de-festas": -0.058461538461536566,
+    "lembrancinhas": -0.05846153846153701,
+    "papelaria-e-personalizados": 0.3000000000000016,
+    "eventos-especiais": -0.2830769230769228
   }
 }
