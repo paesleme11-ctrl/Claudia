@@ -69,7 +69,7 @@
     "25320920885": 1795263982.34942,
     "23193574821": 1795712491.1728003,
     "19697980846": 1795713649.9884887,
-    "22394343234": 1797437291.904072,
+    "22394343234": 1797707970.6455343,
     "22392992790": 1795692551.341942,
     "50205584073": 1795713649.9884887,
     "18499853587": 1795357620.6813223,
@@ -90,7 +90,7 @@
     "18799207815": 1797525785.118182,
     "22494456663": 1797639186.6486535,
     "21399231257": 1797525785.118182,
-    "23693984444": 1797437291.904072,
+    "23693984444": 1797707970.6455343,
     "44269262746": 1797612938.6132445,
     "24316708812": 1797334895.1692598,
     "43726111956": 1797437291.904072,
@@ -102,7 +102,7 @@
     "22394194479": 1797462519.9984844,
     "58252895508": 1796053603.1794798,
     "28757774227": 1797462519.9984844,
-    "23997248551": 1797437291.904072,
+    "23997248551": 1797707970.6455343,
     "58200253216": 1797553230.1088512,
     "18397477770": 1797612938.6132445,
     "21099673727": 1797462519.9984844,
@@ -130,14 +130,14 @@
     "22893480887": 1797540448.3266509,
     "22498844695": 1797553230.1088512,
     "57010443522": 1795915497.112053,
-    "58218794720": 1796519700.208823,
+    "58218794720": 1797707970.6455343,
     "22798548499": 1797612938.6132445,
     "23897985039": 1797627614.1710641,
     "23695181186": 1797639186.6486535,
     "22391603998": 1797612938.6132445,
     "58209958209": 1797437291.904072,
     "48953210289": 1797477649.844556,
-    "42508384555": 1796660155.1202512,
+    "42508384555": 1797707970.6455343,
     "58216299411": 1797639186.6486535,
     "23993635892": 1797593818.5208,
     "23392676801": 1796499066.8754373,
@@ -156,34 +156,11 @@
     "20199843922": 1797695081.7227669,
     "22693848980": 1797695081.7227669,
     "58269034894": 1797695081.7227669,
-    "23097628157": 1797695081.7227669
+    "23097628157": 1797695081.7227669,
+    "22794440615": 1797707970.6455343
   },
-  "last_dispatch": 1797695081.7227669,
+  "last_dispatch": 1797707970.6455343,
   "recentes": [
-    {
-      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "t": 1797437291.904072
-    },
-    {
-      "n": "ADESIVO TRANSPARENTE PERSONALIZADO COM SUA LOGO | VINIL À PROVA D’ÁGUA | ETIQUETA ADESIVA PREMIUM + BRINDE",
-      "t": 1797437291.904072
-    },
-    {
-      "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
-      "t": 1797437291.904072
-    },
-    {
-      "n": "Adesivo Osascorte e Cordão Chaveiro para Moto Carro",
-      "t": 1797437291.904072
-    },
-    {
-      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
-      "t": 1797437291.904072
-    },
-    {
-      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
-      "t": 1797437291.904072
-    },
     {
       "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
       "t": 1797462519.9984844
@@ -423,6 +400,30 @@
     {
       "n": "Saco Plástico PP Transparente Sem Aba 100un Saquinho Para Embalagem de Lembrancinhas Joias e Brindes",
       "t": 1797695081.7227669
+    },
+    {
+      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
+      "t": 1797707970.6455343
+    },
+    {
+      "n": "Vestido Barrado Manga Infantil Menina Estampado Casual Festa Luxo 4 a 12 Anos",
+      "t": 1797707970.6455343
+    },
+    {
+      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
+      "t": 1797707970.6455343
+    },
+    {
+      "n": "Rolo Bobina Embalagem A Vácuo com Ranhuras para Seladora a Vácuo",
+      "t": 1797707970.6455343
+    },
+    {
+      "n": "6/12/18 Caixinhas para Sabonete Personalizada Com Mensagem na Tag",
+      "t": 1797707970.6455343
+    },
+    {
+      "n": "Meia Babado Feminina Infantil Batizado - Princesa-Fofa",
+      "t": 1797707970.6455343
     }
   ],
   "credito": {
@@ -433,9 +434,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.4061538461538441,
-    "lembrancinhas": 0.5938461538461555,
-    "papelaria-e-personalizados": 0.10000000000000231,
-    "eventos-especiais": -0.38769230769230734
+    "decoracao-de-festas": -0.08615384615384403,
+    "lembrancinhas": -0.08615384615384447,
+    "papelaria-e-personalizados": 1.2000000000000024,
+    "eventos-especiais": -1.1276923076923073
   }
 }
