@@ -95,7 +95,7 @@
     "22692169272": 1797525785.118182,
     "22394194479": 1797462519.9984844,
     "58252895508": 1796053603.1794798,
-    "28757774227": 1797462519.9984844,
+    "28757774227": 1797728936.9628737,
     "23997248551": 1797707970.6455343,
     "58200253216": 1797553230.1088512,
     "18397477770": 1797612938.6132445,
@@ -156,34 +156,11 @@
     "23993626299": 1797718801.8336036,
     "22698740586": 1797718801.8336036,
     "58206858086": 1797718801.8336036,
-    "23194919656": 1797718801.8336036
+    "23194919656": 1797718801.8336036,
+    "23498317667": 1797728936.9628737
   },
-  "last_dispatch": 1797718801.8336036,
+  "last_dispatch": 1797728936.9628737,
   "recentes": [
-    {
-      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
-      "t": 1797462519.9984844
-    },
-    {
-      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
-      "t": 1797462519.9984844
-    },
-    {
-      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
-      "t": 1797462519.9984844
-    },
-    {
-      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
-      "t": 1797462519.9984844
-    },
-    {
-      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
-      "t": 1797462519.9984844
-    },
-    {
-      "n": "Kit de Até 50 Caixinha Acrílica Transparente 4x4 5X5 Kit Lembrancinha Festa Personalizado",
-      "t": 1797462519.9984844
-    },
     {
       "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
       "t": 1797477649.844556
@@ -447,6 +424,14 @@
     {
       "n": "Display De Chão Personalizado Com Foto MDF Totem Decoração Festa Aniversário",
       "t": 1797718801.8336036
+    },
+    {
+      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
+      "t": 1797728936.9628737
+    },
+    {
+      "n": "Capa De Cadeira Lisas Kit Com 2 4 E 6 Capas Com Elástico",
+      "t": 1797728936.9628737
     }
   ],
   "credito": {
@@ -457,9 +442,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.016386404293379,
-    "lembrancinhas": -0.08615384615384447,
-    "papelaria-e-personalizados": 1.2000000000000024,
-    "eventos-especiais": -0.19745974955277257
+    "decoracao-de-festas": -1.696386404293379,
+    "lembrancinhas": 0.2338461538461556,
+    "papelaria-e-personalizados": 1.3000000000000025,
+    "eventos-especiais": 0.06254025044722744
   }
 }
