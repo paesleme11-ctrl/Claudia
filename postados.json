@@ -42,9 +42,6 @@
     "22393689713": 1795660043.1537814,
     "22894809775": 1795635323.364098,
     "21297578652": 1795660043.1537814,
-    "44169267861": 1795263982.34942,
-    "47509060943": 1795263982.34942,
-    "25320920885": 1795263982.34942,
     "23193574821": 1795712491.1728003,
     "19697980846": 1795713649.9884887,
     "22394343234": 1797707970.6455343,
@@ -75,7 +72,7 @@
     "22994443307": 1797788359.8653712,
     "58203832002": 1797810685.9271276,
     "58262399646": 1797788359.8653712,
-    "22893738408": 1797593818.5208,
+    "22893738408": 1797857257.4524548,
     "22692169272": 1797810685.9271276,
     "22394194479": 1797771130.6196337,
     "58252895508": 1796053603.1794798,
@@ -88,7 +85,7 @@
     "51815976773": 1797799441.6710696,
     "21697748986": 1797799441.6710696,
     "19999604888": 1797258759.39628,
-    "58210833588": 1797593818.5208,
+    "58210833588": 1797857257.4524548,
     "58254264214": 1797627614.1710641,
     "22594240741": 1797810685.9271276,
     "55455746179": 1797771130.6196337,
@@ -103,8 +100,8 @@
     "19799027342": 1797810685.9271276,
     "23499138848": 1797627614.1710641,
     "22898190626": 1795897228.906205,
-    "23893660973": 1797593818.5208,
-    "23694692390": 1797593818.5208,
+    "23893660973": 1797857257.4524548,
+    "23694692390": 1797857257.4524548,
     "22893480887": 1797540448.3266509,
     "22498844695": 1797828930.822345,
     "57010443522": 1795915497.112053,
@@ -117,7 +114,7 @@
     "48953210289": 1797788359.8653712,
     "42508384555": 1797707970.6455343,
     "58216299411": 1797639186.6486535,
-    "23993635892": 1797593818.5208,
+    "23993635892": 1797857257.4524548,
     "23392676801": 1797718801.8336036,
     "20298320431": 1796579064.5055127,
     "23994061112": 1797828930.822345,
@@ -144,34 +141,11 @@
     "23498317667": 1797728936.9628737,
     "23693686267": 1797799441.6710696,
     "58262815625": 1797799441.6710696,
-    "41881390443": 1797799441.6710696
+    "41881390443": 1797799441.6710696,
+    "58202325443": 1797857257.4524548
   },
-  "last_dispatch": 1797828930.822345,
+  "last_dispatch": 1797857257.4524548,
   "recentes": [
-    {
-      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "t": 1797593818.5208
-    },
-    {
-      "n": "VESTIDO COM FENDA LONGO PARA CASAMENTO, MADRINHAS, FESTA E FORMATURAS",
-      "t": 1797593818.5208
-    },
-    {
-      "n": "Cards Futebol Brasileirão 2026 Pacotes Fechado OL Kits com 24, 48,100 ou 200 Unidades Cartas Surpresa Festa Infantil",
-      "t": 1797593818.5208
-    },
-    {
-      "n": "50 Sacolas Plásticas - 16X20 / 20X30 / 25X35 / 30X40 / 40X50 - Boca de Palhaço / Alça Vazada - Loja",
-      "t": 1797593818.5208
-    },
-    {
-      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
-      "t": 1797593818.5208
-    },
-    {
-      "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
-      "t": 1797593818.5208
-    },
     {
       "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
       "t": 1797612938.6132445
@@ -443,6 +417,30 @@
     {
       "n": "Sapatinho de bebê - Sapatilha Boneca Feminina Batizado",
       "t": 1797828930.822345
+    },
+    {
+      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "t": 1797857257.4524548
+    },
+    {
+      "n": "50 Sacolas Plásticas - 16X20 / 20X30 / 25X35 / 30X40 / 40X50 - Boca de Palhaço / Alça Vazada - Loja",
+      "t": 1797857257.4524548
+    },
+    {
+      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
+      "t": 1797857257.4524548
+    },
+    {
+      "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
+      "t": 1797857257.4524548
+    },
+    {
+      "n": "VESTIDO COM FENDA LONGO PARA CASAMENTO, MADRINHAS, FESTA E FORMATURAS",
+      "t": 1797857257.4524548
+    },
+    {
+      "n": "Kit Com  5 é 10 petisqueira barquinha canoa petiscos churrasco festa frios para servir amendoim caldo branca",
+      "t": 1797857257.4524548
     }
   ],
   "credito": {
@@ -453,9 +451,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.09638640429337864,
-    "lembrancinhas": -0.1661538461538441,
+    "decoracao-de-festas": -0.7763864042933786,
+    "lembrancinhas": 0.15384615384615596,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -2.0
+    "eventos-especiais": -1.74
   }
 }
