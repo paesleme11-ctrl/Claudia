@@ -37,10 +37,7 @@
     "23798128210": 1795537519.5613341,
     "22197514607": 1795537519.5613341,
     "22892833180": 1795635323.364098,
-    "44074380649": 1795233823.6243958,
-    "25316598909": 1795233823.6243958,
     "58255069695": 1795692551.341942,
-    "53006654247": 1795233823.6243958,
     "23698311645": 1795713649.9884887,
     "22393689713": 1795660043.1537814,
     "22894809775": 1795635323.364098,
@@ -84,10 +81,10 @@
     "58252895508": 1796053603.1794798,
     "28757774227": 1797728936.9628737,
     "23997248551": 1797707970.6455343,
-    "58200253216": 1797553230.1088512,
+    "58200253216": 1797828930.822345,
     "18397477770": 1797612938.6132445,
     "21099673727": 1797771130.6196337,
-    "58203664210": 1797553230.1088512,
+    "58203664210": 1797828930.822345,
     "51815976773": 1797799441.6710696,
     "21697748986": 1797799441.6710696,
     "19999604888": 1797258759.39628,
@@ -101,7 +98,7 @@
     "58204736053": 1797593818.5208,
     "46769476747": 1795868500.3605406,
     "22193714570": 1797553230.1088512,
-    "23094534705": 1797553230.1088512,
+    "23094534705": 1797828930.822345,
     "23294797242": 1797639186.6486535,
     "19799027342": 1797810685.9271276,
     "23499138848": 1797627614.1710641,
@@ -109,7 +106,7 @@
     "23893660973": 1797593818.5208,
     "23694692390": 1797593818.5208,
     "22893480887": 1797540448.3266509,
-    "22498844695": 1797553230.1088512,
+    "22498844695": 1797828930.822345,
     "57010443522": 1795915497.112053,
     "58218794720": 1797707970.6455343,
     "22798548499": 1797612938.6132445,
@@ -123,11 +120,11 @@
     "23993635892": 1797593818.5208,
     "23392676801": 1797718801.8336036,
     "20298320431": 1796579064.5055127,
-    "23994061112": 1797540448.3266509,
+    "23994061112": 1797828930.822345,
     "45018389883": 1797462519.9984844,
     "58267614753": 1797695081.7227669,
     "22899435597": 1797258759.39628,
-    "22494660390": 1797553230.1088512,
+    "22494660390": 1797828930.822345,
     "58252605065": 1797627614.1710641,
     "58206242355": 1797627614.1710641,
     "58218344639": 1797627614.1710641,
@@ -149,32 +146,8 @@
     "58262815625": 1797799441.6710696,
     "41881390443": 1797799441.6710696
   },
-  "last_dispatch": 1797810685.9271276,
+  "last_dispatch": 1797828930.822345,
   "recentes": [
-    {
-      "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-      "t": 1797553230.1088512
-    },
-    {
-      "n": "100 Unidades de Saco Plástico Sem Aba Adesiva Transparente Resistente Premium Polipropileno",
-      "t": 1797553230.1088512
-    },
-    {
-      "n": "Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico",
-      "t": 1797553230.1088512
-    },
-    {
-      "n": "Adesivo Personalizado Vinil Transparente Resistente à Água Etiqueta Personalizada",
-      "t": 1797553230.1088512
-    },
-    {
-      "n": "Jogo de Talheres Inox Com Suporte Gaveteiro de Brinde Talher Premium Sortido Completo Sopa",
-      "t": 1797553230.1088512
-    },
-    {
-      "n": "Adesivo Personalizado 4x4cm - Envio 24 Horas",
-      "t": 1797553230.1088512
-    },
     {
       "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
       "t": 1797593818.5208
@@ -446,6 +419,30 @@
     {
       "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
       "t": 1797810685.9271276
+    },
+    {
+      "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+      "t": 1797828930.822345
+    },
+    {
+      "n": "100 Unidades de Saco Plástico Sem Aba Adesiva Transparente Resistente Premium Polipropileno",
+      "t": 1797828930.822345
+    },
+    {
+      "n": "Jogo de Talheres Inox Com Suporte Gaveteiro de Brinde Talher Premium Sortido Completo Sopa",
+      "t": 1797828930.822345
+    },
+    {
+      "n": "Adesivo Personalizado 4x4cm - Envio 24 Horas",
+      "t": 1797828930.822345
+    },
+    {
+      "n": "Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico",
+      "t": 1797828930.822345
+    },
+    {
+      "n": "Sapatinho de bebê - Sapatilha Boneca Feminina Batizado",
+      "t": 1797828930.822345
     }
   ],
   "credito": {
@@ -456,9 +453,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.4163864042933787,
-    "lembrancinhas": 0.5138461538461558,
-    "papelaria-e-personalizados": 1.7000000000000028,
-    "eventos-especiais": -1.74
+    "decoracao-de-festas": -0.09638640429337864,
+    "lembrancinhas": -0.1661538461538441,
+    "papelaria-e-personalizados": 2.0,
+    "eventos-especiais": -2.0
   }
 }
