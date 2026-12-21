@@ -19,7 +19,7 @@
     "22193566084": 1795305327.1859047,
     "58200797547": 1795660043.1537814,
     "22094238842": 1795692551.341942,
-    "20698275228": 1797612938.6132445,
+    "20698275228": 1797888899.7849402,
     "58212447764": 1795635323.364098,
     "22598926569": 1795713649.9884887,
     "23898813796": 1795537519.5613341,
@@ -60,13 +60,13 @@
     "8083342653": 1797771130.6196337,
     "23598945466": 1797799441.6710696,
     "22397976540": 1797437291.904072,
-    "20997808988": 1797612938.6132445,
+    "20997808988": 1797888899.7849402,
     "58204437244": 1797771130.6196337,
     "18799207815": 1797788359.8653712,
     "22494456663": 1797639186.6486535,
     "21399231257": 1797788359.8653712,
     "23693984444": 1797707970.6455343,
-    "44269262746": 1797612938.6132445,
+    "44269262746": 1797888899.7849402,
     "24316708812": 1797334895.1692598,
     "43726111956": 1797437291.904072,
     "22994443307": 1797788359.8653712,
@@ -79,7 +79,7 @@
     "28757774227": 1797728936.9628737,
     "23997248551": 1797707970.6455343,
     "58200253216": 1797828930.822345,
-    "18397477770": 1797612938.6132445,
+    "18397477770": 1797888899.7849402,
     "21099673727": 1797771130.6196337,
     "58203664210": 1797828930.822345,
     "51815976773": 1797799441.6710696,
@@ -106,7 +106,7 @@
     "22498844695": 1797828930.822345,
     "57010443522": 1795915497.112053,
     "58218794720": 1797707970.6455343,
-    "22798548499": 1797612938.6132445,
+    "22798548499": 1797888899.7849402,
     "23897985039": 1797627614.1710641,
     "23695181186": 1797639186.6486535,
     "22391603998": 1797612938.6132445,
@@ -118,7 +118,7 @@
     "23392676801": 1797718801.8336036,
     "20298320431": 1796579064.5055127,
     "23994061112": 1797828930.822345,
-    "45018389883": 1797462519.9984844,
+    "45018389883": 1797888899.7849402,
     "58267614753": 1797695081.7227669,
     "22899435597": 1797258759.39628,
     "22494660390": 1797828930.822345,
@@ -144,56 +144,8 @@
     "41881390443": 1797799441.6710696,
     "58202325443": 1797857257.4524548
   },
-  "last_dispatch": 1797857257.4524548,
+  "last_dispatch": 1797888899.7849402,
   "recentes": [
-    {
-      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "t": 1797612938.6132445
-    },
-    {
-      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
-      "t": 1797612938.6132445
-    },
-    {
-      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
-      "t": 1797612938.6132445
-    },
-    {
-      "n": "Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha presente Páscoa caixa sapato natural delivery",
-      "t": 1797612938.6132445
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1797612938.6132445
-    },
-    {
-      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
-      "t": 1797612938.6132445
-    },
-    {
-      "n": "Kit com 2/5/10/20 Fio de Fada 2 Metros Led Para Decoração Festa Natal Arte Presente Ambiente Decorado Charme Baterias",
-      "t": 1797627614.1710641
-    },
-    {
-      "n": "Vestido Musa Suplex Premium Toque Macio Alta Qualidade Envio Imediato",
-      "t": 1797627614.1710641
-    },
-    {
-      "n": "Cortina Metalizada para Festa 2x1m Painel Decorativo Fundo Fotográfico Aniversário Chá de Bebê",
-      "t": 1797627614.1710641
-    },
-    {
-      "n": "Kit 100 Envelope De Segurança Embalagem Envio Tamanho 12x18 13x25 15x20 19x25 20x20 20x30 26x36 32x40 40x50",
-      "t": 1797627614.1710641
-    },
-    {
-      "n": "Kit Formatura Infantil Anel ABC + Pulseira Personalizada com Nome + Caixinha Camurça Personalizada Presente",
-      "t": 1797627614.1710641
-    },
-    {
-      "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
-      "t": 1797627614.1710641
-    },
     {
       "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
       "t": 1797639186.6486535
@@ -441,6 +393,30 @@
     {
       "n": "Kit Com  5 é 10 petisqueira barquinha canoa petiscos churrasco festa frios para servir amendoim caldo branca",
       "t": 1797857257.4524548
+    },
+    {
+      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
+      "t": 1797888899.7849402
+    },
+    {
+      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
+      "t": 1797888899.7849402
+    },
+    {
+      "n": "Kit de Até 50 Caixinha Acrílica Transparente 4x4 5X5 Kit Lembrancinha Festa Personalizado",
+      "t": 1797888899.7849402
+    },
+    {
+      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
+      "t": 1797888899.7849402
+    },
+    {
+      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
+      "t": 1797888899.7849402
+    },
+    {
+      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
+      "t": 1797888899.7849402
     }
   ],
   "credito": {
@@ -451,9 +427,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.7763864042933786,
-    "lembrancinhas": 0.15384615384615596,
+    "decoracao-de-festas": -1.4563864042933785,
+    "lembrancinhas": 0.473846153846156,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -1.74
+    "eventos-especiais": -1.48
   }
 }
