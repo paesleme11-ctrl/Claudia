@@ -4,7 +4,6 @@
     "21678240017": 1795692551.341942,
     "25293647491": 1795568156.0973241,
     "23994387054": 1795713649.9884887,
-    "27620799823": 1795357620.6813223,
     "52908490120": 1795712491.1728003,
     "22494941454": 1795712491.1728003,
     "58262387632": 1795537519.5613341,
@@ -46,7 +45,6 @@
     "22394343234": 1797707970.6455343,
     "22392992790": 1795692551.341942,
     "50205584073": 1795713649.9884887,
-    "18499853587": 1795357620.6813223,
     "22697063003": 1795380392.9736474,
     "43232380242": 1795380392.9736474,
     "22697383155": 1795380392.9736474,
@@ -106,8 +104,8 @@
     "57010443522": 1795915497.112053,
     "58218794720": 1797707970.6455343,
     "22798548499": 1797888899.7849402,
-    "23897985039": 1797627614.1710641,
-    "23695181186": 1797639186.6486535,
+    "23897985039": 1797960491.245368,
+    "23695181186": 1797960491.245368,
     "22391603998": 1797907911.5727859,
     "58209958209": 1797788359.8653712,
     "48953210289": 1797788359.8653712,
@@ -118,17 +116,17 @@
     "20298320431": 1796579064.5055127,
     "23994061112": 1797828930.822345,
     "45018389883": 1797888899.7849402,
-    "58267614753": 1797695081.7227669,
+    "58267614753": 1797960491.245368,
     "22899435597": 1797258759.39628,
     "22494660390": 1797828930.822345,
     "58252605065": 1797907911.5727859,
-    "58206242355": 1797627614.1710641,
+    "58206242355": 1797960491.245368,
     "58218344639": 1797627614.1710641,
     "22892923302": 1797639186.6486535,
     "58215974492": 1797639186.6486535,
     "58256459079": 1797695081.7227669,
-    "20199843922": 1797695081.7227669,
-    "22693848980": 1797695081.7227669,
+    "20199843922": 1797960491.245368,
+    "22693848980": 1797960491.245368,
     "58269034894": 1797695081.7227669,
     "23097628157": 1797695081.7227669,
     "22794440615": 1797707970.6455343,
@@ -143,32 +141,8 @@
     "41881390443": 1797799441.6710696,
     "58202325443": 1797857257.4524548
   },
-  "last_dispatch": 1797907911.5727859,
+  "last_dispatch": 1797960491.245368,
   "recentes": [
-    {
-      "n": "Anjo de Natal decorativo - Com ou Sem Vela LED - Decoração Natalina - Presente - Batizado - Anjo da Guarda",
-      "t": 1797695081.7227669
-    },
-    {
-      "n": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura Casamento Modelo Princesa",
-      "t": 1797695081.7227669
-    },
-    {
-      "n": "Bomba Inflador Manual de Balão Bexiga De Encher Balões e Bombinha de ar Cavalinho Upa Upa",
-      "t": 1797695081.7227669
-    },
-    {
-      "n": "K-Othrine SC 25 Envu - 30 mL Nova Embalagem",
-      "t": 1797695081.7227669
-    },
-    {
-      "n": "Kit 10 Topo Bolo Feliz Natal Papel Laminado Decoração Festa",
-      "t": 1797695081.7227669
-    },
-    {
-      "n": "Saco Plástico PP Transparente Sem Aba 100un Saquinho Para Embalagem de Lembrancinhas Joias e Brindes",
-      "t": 1797695081.7227669
-    },
     {
       "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
       "t": 1797707970.6455343
@@ -416,6 +390,30 @@
     {
       "n": "Kit 100 Envelope De Segurança Embalagem Envio Tamanho 12x18 13x25 15x20 19x25 20x20 20x30 26x36 32x40 40x50",
       "t": 1797907911.5727859
+    },
+    {
+      "n": "Anjo Decorativo Iluminado com Design Vazado para interiores | 15 e 18 cm | Kit ou Unidade - Batizado - Presente - Fé",
+      "t": 1797960491.245368
+    },
+    {
+      "n": "Vestido Musa Suplex Premium Toque Macio Alta Qualidade Envio Imediato",
+      "t": 1797960491.245368
+    },
+    {
+      "n": "Cortina Metalizada para Festa 2x1m Painel Decorativo Fundo Fotográfico Aniversário Chá de Bebê",
+      "t": 1797960491.245368
+    },
+    {
+      "n": "Bomba Inflador Manual de Balão Bexiga De Encher Balões e Bombinha de ar Cavalinho Upa Upa",
+      "t": 1797960491.245368
+    },
+    {
+      "n": "K-Othrine SC 25 Envu - 30 mL Nova Embalagem",
+      "t": 1797960491.245368
+    },
+    {
+      "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
+      "t": 1797960491.245368
     }
   ],
   "credito": {
@@ -426,9 +424,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.4256171735241479,
-    "lembrancinhas": -0.4953846153846131,
+    "decoracao-de-festas": -1.3948479427549172,
+    "lembrancinhas": -0.46461538461538243,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -0.5415384615384615
+    "eventos-especiais": -0.6030769230769231
   }
 }
