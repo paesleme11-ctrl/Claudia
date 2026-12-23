@@ -69,7 +69,7 @@
     "22692169272": 1797810685.9271276,
     "22394194479": 1797771130.6196337,
     "58252895508": 1796053603.1794798,
-    "28757774227": 1797728936.9628737,
+    "28757774227": 1797993611.2312703,
     "23997248551": 1797978411.6381462,
     "58200253216": 1797828930.822345,
     "18397477770": 1797888899.7849402,
@@ -105,10 +105,10 @@
     "22391603998": 1797907911.5727859,
     "58209958209": 1797788359.8653712,
     "48953210289": 1797788359.8653712,
-    "42508384555": 1797707970.6455343,
+    "42508384555": 1797993611.2312703,
     "58216299411": 1797907911.5727859,
     "23993635892": 1797857257.4524548,
-    "23392676801": 1797718801.8336036,
+    "23392676801": 1797993611.2312703,
     "20298320431": 1796579064.5055127,
     "23994061112": 1797828930.822345,
     "45018389883": 1797888899.7849402,
@@ -118,13 +118,13 @@
     "58252605065": 1797907911.5727859,
     "58206242355": 1797960491.245368,
     "58218344639": 1797627614.1710641,
-    "22892923302": 1797639186.6486535,
+    "22892923302": 1797993611.2312703,
     "58215974492": 1797639186.6486535,
     "58256459079": 1797978411.6381462,
     "20199843922": 1797960491.245368,
     "22693848980": 1797960491.245368,
     "58269034894": 1797695081.7227669,
-    "23097628157": 1797695081.7227669,
+    "23097628157": 1797993611.2312703,
     "22794440615": 1797707970.6455343,
     "58201894802": 1797978411.6381462,
     "23993626299": 1797718801.8336036,
@@ -135,18 +135,11 @@
     "23693686267": 1797799441.6710696,
     "58262815625": 1797799441.6710696,
     "41881390443": 1797799441.6710696,
-    "58202325443": 1797857257.4524548
+    "58202325443": 1797857257.4524548,
+    "19398030304": 1797993611.2312703
   },
-  "last_dispatch": 1797978411.6381462,
+  "last_dispatch": 1797993611.2312703,
   "recentes": [
-    {
-      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
-      "t": 1797728936.9628737
-    },
-    {
-      "n": "Capa De Cadeira Lisas Kit Com 2 4 E 6 Capas Com Elástico",
-      "t": 1797728936.9628737
-    },
     {
       "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
       "t": 1797771130.6196337
@@ -386,6 +379,30 @@
     {
       "n": "1 Display de Chão Totem Festa Personalizado Foto Mdf Toten para Festa LEIA A DESCRIÇÃO",
       "t": 1797978411.6381462
+    },
+    {
+      "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
+      "t": 1797993611.2312703
+    },
+    {
+      "n": "Saco Plástico PP Transparente Sem Aba 100un Saquinho Para Embalagem de Lembrancinhas Joias e Brindes",
+      "t": 1797993611.2312703
+    },
+    {
+      "n": "KIT 100 UNHAS POSTIÇAS AMENDOADA NATURAL REALISTA + BRINDE ESPECIAL",
+      "t": 1797993611.2312703
+    },
+    {
+      "n": "Vestido Barrado Manga Infantil Menina Estampado Casual Festa Luxo 4 a 12 Anos",
+      "t": 1797993611.2312703
+    },
+    {
+      "n": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
+      "t": 1797993611.2312703
+    },
+    {
+      "n": "Balão Redondo 5, 9 e 16 Polegadas - Pic Pic – Bexiga Coloridos Premium Decorativos para Festa",
+      "t": 1797993611.2312703
     }
   ],
   "credito": {
@@ -396,9 +413,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -2.0,
-    "lembrancinhas": -0.14461538461538237,
+    "decoracao-de-festas": -1.68,
+    "lembrancinhas": -0.8246153846153823,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -1.343076923076923
+    "eventos-especiais": -2.0
   }
 }
