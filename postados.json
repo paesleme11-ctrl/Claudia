@@ -25,13 +25,10 @@
     "22401382655": 1795692551.341942,
     "23096150316": 1798043348.615703,
     "58268255011": 1795537519.5613341,
-    "20199206047": 1795469567.3328388,
     "21998270875": 1795537519.5613341,
     "27123077441": 1795568156.0973241,
-    "43852360893": 1795469567.3328388,
     "23992649270": 1795568156.0973241,
     "22394494115": 1795635323.364098,
-    "22293575369": 1795469567.3328388,
     "23798128210": 1795537519.5613341,
     "22197514607": 1795537519.5613341,
     "22892833180": 1795635323.364098,
@@ -47,22 +44,20 @@
     "50205584073": 1795713649.9884887,
     "23898566928": 1797810685.9271276,
     "23197685907": 1795712491.1728003,
-    "22797545994": 1795469567.3328388,
-    "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
     "8083342653": 1798043348.615703,
-    "23598945466": 1797799441.6710696,
+    "23598945466": 1798061665.0459332,
     "22397976540": 1797437291.904072,
     "20997808988": 1797888899.7849402,
     "58204437244": 1797771130.6196337,
-    "18799207815": 1797788359.8653712,
+    "18799207815": 1798061665.0459332,
     "22494456663": 1797907911.5727859,
     "21399231257": 1797788359.8653712,
     "23693984444": 1797707970.6455343,
     "44269262746": 1797888899.7849402,
     "24316708812": 1797334895.1692598,
     "43726111956": 1797437291.904072,
-    "22994443307": 1797788359.8653712,
+    "22994443307": 1798061665.0459332,
     "58203832002": 1797810685.9271276,
     "58262399646": 1797788359.8653712,
     "22893738408": 1797857257.4524548,
@@ -81,7 +76,7 @@
     "58210833588": 1797857257.4524548,
     "58254264214": 1797907911.5727859,
     "22594240741": 1797810685.9271276,
-    "55455746179": 1797771130.6196337,
+    "55455746179": 1798061665.0459332,
     "23992747038": 1797810685.9271276,
     "40284503884": 1797540448.3266509,
     "22297280557": 1796748886.7649772,
@@ -103,8 +98,8 @@
     "23897985039": 1797960491.245368,
     "23695181186": 1797960491.245368,
     "22391603998": 1797907911.5727859,
-    "58209958209": 1797788359.8653712,
-    "48953210289": 1797788359.8653712,
+    "58209958209": 1798061665.0459332,
+    "48953210289": 1798061665.0459332,
     "42508384555": 1797993611.2312703,
     "58216299411": 1797907911.5727859,
     "23993635892": 1797857257.4524548,
@@ -140,56 +135,8 @@
     "20099702470": 1798043348.615703,
     "58262406409": 1798043348.615703
   },
-  "last_dispatch": 1798043348.615703,
+  "last_dispatch": 1798061665.0459332,
   "recentes": [
-    {
-      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
-      "t": 1797788359.8653712
-    },
-    {
-      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
-      "t": 1797788359.8653712
-    },
-    {
-      "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
-      "t": 1797788359.8653712
-    },
-    {
-      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
-      "t": 1797788359.8653712
-    },
-    {
-      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
-      "t": 1797788359.8653712
-    },
-    {
-      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
-      "t": 1797788359.8653712
-    },
-    {
-      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
-      "t": 1797799441.6710696
-    },
-    {
-      "n": "Porta Ampolas - Proteção Reforçada e Portátil Segura + Brinde Tirze",
-      "t": 1797799441.6710696
-    },
-    {
-      "n": "Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura Plasútil",
-      "t": 1797799441.6710696
-    },
-    {
-      "n": "Etiquetas Adesivas de Temperos e Condimentos 67 Unidades Adesivo Vinil Prova D´Água",
-      "t": 1797799441.6710696
-    },
-    {
-      "n": "Vestido Longo  Feminino  Duna Premium Eventos Casual Festa Formatura Confortable Elegante",
-      "t": 1797799441.6710696
-    },
-    {
-      "n": "Sapatilha Infantil Menina Batizado Branca Daminha Festa Casamento Confortável Antiderrapante Leve Feminina 20 ao 34",
-      "t": 1797799441.6710696
-    },
     {
       "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
       "t": 1797810685.9271276
@@ -405,6 +352,30 @@
     {
       "n": "20 a 100 un - Mini Sacolinha Personalizada Com Logo Embalagem Para Bijus, Lojas E Acessórios Brindes",
       "t": 1798043348.615703
+    },
+    {
+      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
+      "t": 1798061665.0459332
+    },
+    {
+      "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
+      "t": 1798061665.0459332
+    },
+    {
+      "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
+      "t": 1798061665.0459332
+    },
+    {
+      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
+      "t": 1798061665.0459332
+    },
+    {
+      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
+      "t": 1798061665.0459332
+    },
+    {
+      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
+      "t": 1798061665.0459332
     }
   ],
   "credito": {
@@ -415,9 +386,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.3599999999999999,
-    "lembrancinhas": -2.0,
-    "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -1.74
+    "decoracao-de-festas": -1.0399999999999998,
+    "lembrancinhas": -1.68,
+    "papelaria-e-personalizados": 1.0999999999999996,
+    "eventos-especiais": -1.48
   }
 }
