@@ -23,7 +23,7 @@
     "23898813796": 1795537519.5613341,
     "58206612939": 1795712491.1728003,
     "22401382655": 1795692551.341942,
-    "23096150316": 1797771130.6196337,
+    "23096150316": 1798043348.615703,
     "58268255011": 1795537519.5613341,
     "20199206047": 1795469567.3328388,
     "21998270875": 1795537519.5613341,
@@ -50,7 +50,7 @@
     "22797545994": 1795469567.3328388,
     "58264844303": 1795469567.3328388,
     "22394896507": 1795660043.1537814,
-    "8083342653": 1797771130.6196337,
+    "8083342653": 1798043348.615703,
     "23598945466": 1797799441.6710696,
     "22397976540": 1797437291.904072,
     "20997808988": 1797888899.7849402,
@@ -67,13 +67,13 @@
     "58262399646": 1797788359.8653712,
     "22893738408": 1797857257.4524548,
     "22692169272": 1797810685.9271276,
-    "22394194479": 1797771130.6196337,
+    "22394194479": 1798043348.615703,
     "58252895508": 1796053603.1794798,
     "28757774227": 1797993611.2312703,
     "23997248551": 1797978411.6381462,
     "58200253216": 1797828930.822345,
     "18397477770": 1797888899.7849402,
-    "21099673727": 1797771130.6196337,
+    "21099673727": 1798043348.615703,
     "58203664210": 1797828930.822345,
     "51815976773": 1797799441.6710696,
     "21697748986": 1797799441.6710696,
@@ -136,34 +136,12 @@
     "58262815625": 1797799441.6710696,
     "41881390443": 1797799441.6710696,
     "58202325443": 1797857257.4524548,
-    "19398030304": 1797993611.2312703
+    "19398030304": 1797993611.2312703,
+    "20099702470": 1798043348.615703,
+    "58262406409": 1798043348.615703
   },
-  "last_dispatch": 1797993611.2312703,
+  "last_dispatch": 1798043348.615703,
   "recentes": [
-    {
-      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
-      "t": 1797771130.6196337
-    },
-    {
-      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
-      "t": 1797771130.6196337
-    },
-    {
-      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
-      "t": 1797771130.6196337
-    },
-    {
-      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
-      "t": 1797771130.6196337
-    },
-    {
-      "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
-      "t": 1797771130.6196337
-    },
-    {
-      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
-      "t": 1797771130.6196337
-    },
     {
       "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
       "t": 1797788359.8653712
@@ -403,6 +381,30 @@
     {
       "n": "Balão Redondo 5, 9 e 16 Polegadas - Pic Pic – Bexiga Coloridos Premium Decorativos para Festa",
       "t": 1797993611.2312703
+    },
+    {
+      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
+      "t": 1798043348.615703
+    },
+    {
+      "n": "ADESIVOS DOURADOS OU PRATA METÁLICO FUNDO TRANSPARENTE - TAMANHOS ESPECIAIS, LOJAS, CASAMENTO,  EVENTOS, 15 ANOS",
+      "t": 1798043348.615703
+    },
+    {
+      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
+      "t": 1798043348.615703
+    },
+    {
+      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
+      "t": 1798043348.615703
+    },
+    {
+      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
+      "t": 1798043348.615703
+    },
+    {
+      "n": "20 a 100 un - Mini Sacolinha Personalizada Com Logo Embalagem Para Bijus, Lojas E Acessórios Brindes",
+      "t": 1798043348.615703
     }
   ],
   "credito": {
@@ -413,9 +415,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.68,
-    "lembrancinhas": -0.8246153846153823,
+    "decoracao-de-festas": -1.3599999999999999,
+    "lembrancinhas": -2.0,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -2.0
+    "eventos-especiais": -1.74
   }
 }
