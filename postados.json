@@ -42,17 +42,17 @@
     "22394343234": 1797978411.6381462,
     "22392992790": 1795692551.341942,
     "50205584073": 1795713649.9884887,
-    "23898566928": 1797810685.9271276,
+    "23898566928": 1798077238.7014842,
     "23197685907": 1795712491.1728003,
     "22394896507": 1795660043.1537814,
     "8083342653": 1798043348.615703,
     "23598945466": 1798061665.0459332,
     "22397976540": 1797437291.904072,
     "20997808988": 1797888899.7849402,
-    "58204437244": 1797771130.6196337,
+    "58204437244": 1798077238.7014842,
     "18799207815": 1798061665.0459332,
     "22494456663": 1797907911.5727859,
-    "21399231257": 1797788359.8653712,
+    "21399231257": 1798077238.7014842,
     "23693984444": 1797707970.6455343,
     "44269262746": 1797888899.7849402,
     "24316708812": 1797334895.1692598,
@@ -75,9 +75,9 @@
     "19999604888": 1797258759.39628,
     "58210833588": 1797857257.4524548,
     "58254264214": 1797907911.5727859,
-    "22594240741": 1797810685.9271276,
+    "22594240741": 1798077238.7014842,
     "55455746179": 1798061665.0459332,
-    "23992747038": 1797810685.9271276,
+    "23992747038": 1798077238.7014842,
     "40284503884": 1797540448.3266509,
     "22297280557": 1796748886.7649772,
     "58204736053": 1797593818.5208,
@@ -133,34 +133,11 @@
     "58202325443": 1797857257.4524548,
     "19398030304": 1797993611.2312703,
     "20099702470": 1798043348.615703,
-    "58262406409": 1798043348.615703
+    "58262406409": 1798043348.615703,
+    "18998115361": 1798077238.7014842
   },
-  "last_dispatch": 1798061665.0459332,
+  "last_dispatch": 1798077238.7014842,
   "recentes": [
-    {
-      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
-      "t": 1797810685.9271276
-    },
-    {
-      "n": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
-      "t": 1797810685.9271276
-    },
-    {
-      "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
-      "t": 1797810685.9271276
-    },
-    {
-      "n": "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm",
-      "t": 1797810685.9271276
-    },
-    {
-      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
-      "t": 1797810685.9271276
-    },
-    {
-      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
-      "t": 1797810685.9271276
-    },
     {
       "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
       "t": 1797828930.822345
@@ -376,6 +353,30 @@
     {
       "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
       "t": 1798061665.0459332
+    },
+    {
+      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
+      "t": 1798077238.7014842
+    },
+    {
+      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
+      "t": 1798077238.7014842
+    },
+    {
+      "n": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
+      "t": 1798077238.7014842
+    },
+    {
+      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
+      "t": 1798077238.7014842
+    },
+    {
+      "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
+      "t": 1798077238.7014842
+    },
+    {
+      "n": "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm",
+      "t": 1798077238.7014842
     }
   ],
   "credito": {
@@ -386,9 +387,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.0399999999999998,
-    "lembrancinhas": -1.68,
-    "papelaria-e-personalizados": 1.0999999999999996,
-    "eventos-especiais": -1.48
+    "decoracao-de-festas": -0.7199999999999998,
+    "lembrancinhas": -1.3599999999999999,
+    "papelaria-e-personalizados": -0.8000000000000003,
+    "eventos-especiais": -0.21999999999999997
   }
 }
