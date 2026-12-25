@@ -39,7 +39,7 @@
     "20997808988": 1798162084.6465638,
     "58204437244": 1798077238.7014842,
     "18799207815": 1798061665.0459332,
-    "22494456663": 1797907911.5727859,
+    "22494456663": 1798213080.86574,
     "21399231257": 1798077238.7014842,
     "23693984444": 1797707970.6455343,
     "44269262746": 1798162084.6465638,
@@ -72,7 +72,7 @@
     "46769476747": 1795868500.3605406,
     "22193714570": 1797553230.1088512,
     "23094534705": 1798127710.953122,
-    "23294797242": 1797907911.5727859,
+    "23294797242": 1798213080.86574,
     "19799027342": 1798146680.9340994,
     "23499138848": 1797978411.6381462,
     "22898190626": 1795897228.906205,
@@ -85,7 +85,7 @@
     "22798548499": 1798162084.6465638,
     "23897985039": 1797960491.245368,
     "23695181186": 1797960491.245368,
-    "22391603998": 1797907911.5727859,
+    "22391603998": 1798213080.86574,
     "58209958209": 1798061665.0459332,
     "48953210289": 1798061665.0459332,
     "42508384555": 1797993611.2312703,
@@ -94,11 +94,11 @@
     "23392676801": 1797993611.2312703,
     "20298320431": 1796579064.5055127,
     "23994061112": 1798146680.9340994,
-    "45018389883": 1797888899.7849402,
+    "45018389883": 1798213080.86574,
     "58267614753": 1797960491.245368,
     "22899435597": 1797258759.39628,
     "22494660390": 1798127710.953122,
-    "58252605065": 1797907911.5727859,
+    "58252605065": 1798213080.86574,
     "58206242355": 1797960491.245368,
     "58218344639": 1797627614.1710641,
     "22892923302": 1797993611.2312703,
@@ -111,7 +111,7 @@
     "22794440615": 1797707970.6455343,
     "58201894802": 1797978411.6381462,
     "23993626299": 1797718801.8336036,
-    "22698740586": 1797718801.8336036,
+    "22698740586": 1798213080.86574,
     "58206858086": 1797718801.8336036,
     "23194919656": 1797718801.8336036,
     "23498317667": 1797728936.9628737,
@@ -124,32 +124,8 @@
     "58262406409": 1798043348.615703,
     "18998115361": 1798077238.7014842
   },
-  "last_dispatch": 1798162084.6465638,
+  "last_dispatch": 1798213080.86574,
   "recentes": [
-    {
-      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
-      "t": 1797907911.5727859
-    },
-    {
-      "n": "Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banheiro Pia Cozinha Lixeira 40 Sacos por Rolo",
-      "t": 1797907911.5727859
-    },
-    {
-      "n": "Kit com 2/5/10/20 Fio de Fada 2 Metros Led Para Decoração Festa Natal Arte Presente Ambiente Decorado Charme Baterias",
-      "t": 1797907911.5727859
-    },
-    {
-      "n": "Kit Bexiga de Água Splash Ball 111/222/333/444/555 Balões",
-      "t": 1797907911.5727859
-    },
-    {
-      "n": "Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha presente Páscoa caixa sapato natural delivery",
-      "t": 1797907911.5727859
-    },
-    {
-      "n": "Kit 100 Envelope De Segurança Embalagem Envio Tamanho 12x18 13x25 15x20 19x25 20x20 20x30 26x36 32x40 40x50",
-      "t": 1797907911.5727859
-    },
     {
       "n": "Anjo Decorativo Iluminado com Design Vazado para interiores | 15 e 18 cm | Kit ou Unidade - Batizado - Presente - Fé",
       "t": 1797960491.245368
@@ -365,6 +341,30 @@
     {
       "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
       "t": 1798162084.6465638
+    },
+    {
+      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
+      "t": 1798213080.86574
+    },
+    {
+      "n": "Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banheiro Pia Cozinha Lixeira 40 Sacos por Rolo",
+      "t": 1798213080.86574
+    },
+    {
+      "n": "Kit com 2/5/10/20 Fio de Fada 2 Metros Led Para Decoração Festa Natal Arte Presente Ambiente Decorado Charme Baterias",
+      "t": 1798213080.86574
+    },
+    {
+      "n": "Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha presente Páscoa caixa sapato natural delivery",
+      "t": 1798213080.86574
+    },
+    {
+      "n": "Tag de Papel Kraft 4cm + Fio Incluso - Pronta Entrega!!! Obrigado (a) pela Presença Lembrancinha, Chá de Bebê.",
+      "t": 1798213080.86574
+    },
+    {
+      "n": "Kit de Até 50 Caixinha Acrílica Transparente 4x4 5X5 Kit Lembrancinha Festa Personalizado",
+      "t": 1798213080.86574
     }
   ],
   "credito": {
@@ -375,9 +375,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.7599999999999996,
-    "lembrancinhas": -0.3999999999999997,
+    "decoracao-de-festas": -0.7292307692307689,
+    "lembrancinhas": -1.369230769230769,
     "papelaria-e-personalizados": 0.5,
-    "eventos-especiais": -1.44
+    "eventos-especiais": -1.5015384615384615
   }
 }
