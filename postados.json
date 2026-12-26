@@ -1,21 +1,10 @@
 {
   "postados": {
-    "23994387054": 1795713649.9884887,
-    "52908490120": 1795712491.1728003,
-    "22494941454": 1795712491.1728003,
-    "58254138962": 1795712491.1728003,
     "20698275228": 1798162084.6465638,
-    "22598926569": 1795713649.9884887,
-    "58206612939": 1795712491.1728003,
-    "23096150316": 1798043348.615703,
-    "23698311645": 1795713649.9884887,
-    "23193574821": 1795712491.1728003,
-    "19697980846": 1795713649.9884887,
+    "23096150316": 1798310722.1368012,
     "22394343234": 1798246788.9224806,
-    "50205584073": 1795713649.9884887,
     "23898566928": 1798077238.7014842,
-    "23197685907": 1795712491.1728003,
-    "8083342653": 1798043348.615703,
+    "8083342653": 1798310722.1368012,
     "23598945466": 1798061665.0459332,
     "22397976540": 1797437291.904072,
     "20997808988": 1798162084.6465638,
@@ -32,13 +21,13 @@
     "58262399646": 1798127710.953122,
     "22893738408": 1798127710.953122,
     "22692169272": 1798127710.953122,
-    "22394194479": 1798043348.615703,
+    "22394194479": 1798310722.1368012,
     "58252895508": 1796053603.1794798,
     "28757774227": 1798293889.1039836,
     "23997248551": 1798246788.9224806,
     "58200253216": 1798146680.9340994,
     "18397477770": 1798162084.6465638,
-    "21099673727": 1798043348.615703,
+    "21099673727": 1798310722.1368012,
     "58203664210": 1798146680.9340994,
     "51815976773": 1798231907.126952,
     "21697748986": 1797799441.6710696,
@@ -84,7 +73,7 @@
     "58206242355": 1798231907.126952,
     "58218344639": 1797627614.1710641,
     "22892923302": 1797993611.2312703,
-    "58215974492": 1797639186.6486535,
+    "58215974492": 1798310722.1368012,
     "58256459079": 1798246788.9224806,
     "20199843922": 1798293889.1039836,
     "22693848980": 1798293889.1039836,
@@ -105,34 +94,11 @@
     "20099702470": 1798043348.615703,
     "58262406409": 1798043348.615703,
     "18998115361": 1798077238.7014842,
-    "21198286873": 1798231907.126952
+    "21198286873": 1798231907.126952,
+    "3000524244": 1798310722.1368012
   },
-  "last_dispatch": 1798293889.1039836,
+  "last_dispatch": 1798310722.1368012,
   "recentes": [
-    {
-      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
-      "t": 1798043348.615703
-    },
-    {
-      "n": "ADESIVOS DOURADOS OU PRATA METÁLICO FUNDO TRANSPARENTE - TAMANHOS ESPECIAIS, LOJAS, CASAMENTO,  EVENTOS, 15 ANOS",
-      "t": 1798043348.615703
-    },
-    {
-      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
-      "t": 1798043348.615703
-    },
-    {
-      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
-      "t": 1798043348.615703
-    },
-    {
-      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
-      "t": 1798043348.615703
-    },
-    {
-      "n": "20 a 100 un - Mini Sacolinha Personalizada Com Logo Embalagem Para Bijus, Lojas E Acessórios Brindes",
-      "t": 1798043348.615703
-    },
     {
       "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
       "t": 1798061665.0459332
@@ -348,6 +314,30 @@
     {
       "n": "Bomba Inflador Manual de Balão Bexiga De Encher Balões e Bombinha de ar Cavalinho Upa Upa",
       "t": 1798293889.1039836
+    },
+    {
+      "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
+      "t": 1798310722.1368012
+    },
+    {
+      "n": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
+      "t": 1798310722.1368012
+    },
+    {
+      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
+      "t": 1798310722.1368012
+    },
+    {
+      "n": "Mini Cartões com Versículos Bíblicos - Brinde Mimo para Cliente com Frases Deus",
+      "t": 1798310722.1368012
+    },
+    {
+      "n": "Flor de Papel Kit 16 Unidades Topo de Bolo Topper Roseta Folha Dourada Decoração Festa Luxo Casamento Batizado",
+      "t": 1798310722.1368012
+    },
+    {
+      "n": "Caneca Personalizada com Foto + Caixinha de Presente",
+      "t": 1798310722.1368012
     }
   ],
   "credito": {
@@ -358,9 +348,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.0584615384615381,
-    "lembrancinhas": -0.6984615384615382,
+    "decoracao-de-festas": -1.0276923076923075,
+    "lembrancinhas": -1.6676923076923076,
     "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -2.0
+    "eventos-especiais": -1.0615384615384615
   }
 }
