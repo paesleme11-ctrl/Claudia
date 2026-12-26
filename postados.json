@@ -5,18 +5,18 @@
     "22394343234": 1798246788.9224806,
     "23898566928": 1798077238.7014842,
     "8083342653": 1798310722.1368012,
-    "23598945466": 1798061665.0459332,
+    "23598945466": 1798324024.770556,
     "22397976540": 1797437291.904072,
     "20997808988": 1798162084.6465638,
     "58204437244": 1798077238.7014842,
-    "18799207815": 1798061665.0459332,
+    "18799207815": 1798324024.770556,
     "22494456663": 1798213080.86574,
     "21399231257": 1798077238.7014842,
     "23693984444": 1797707970.6455343,
     "44269262746": 1798162084.6465638,
     "24316708812": 1797334895.1692598,
     "43726111956": 1797437291.904072,
-    "22994443307": 1798061665.0459332,
+    "22994443307": 1798324024.770556,
     "58203832002": 1797810685.9271276,
     "58262399646": 1798127710.953122,
     "22893738408": 1798127710.953122,
@@ -35,7 +35,7 @@
     "58210833588": 1798231907.126952,
     "58254264214": 1798231907.126952,
     "22594240741": 1798077238.7014842,
-    "55455746179": 1798061665.0459332,
+    "55455746179": 1798324024.770556,
     "23992747038": 1798077238.7014842,
     "40284503884": 1797540448.3266509,
     "22297280557": 1796748886.7649772,
@@ -57,8 +57,8 @@
     "23897985039": 1798246788.9224806,
     "23695181186": 1798246788.9224806,
     "22391603998": 1798213080.86574,
-    "58209958209": 1798061665.0459332,
-    "48953210289": 1798061665.0459332,
+    "58209958209": 1798324024.770556,
+    "48953210289": 1798324024.770556,
     "42508384555": 1798293889.1039836,
     "58216299411": 1797907911.5727859,
     "23993635892": 1798162084.6465638,
@@ -97,32 +97,8 @@
     "21198286873": 1798231907.126952,
     "3000524244": 1798310722.1368012
   },
-  "last_dispatch": 1798310722.1368012,
+  "last_dispatch": 1798324024.770556,
   "recentes": [
-    {
-      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
-      "t": 1798061665.0459332
-    },
-    {
-      "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
-      "t": 1798061665.0459332
-    },
-    {
-      "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
-      "t": 1798061665.0459332
-    },
-    {
-      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
-      "t": 1798061665.0459332
-    },
-    {
-      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
-      "t": 1798061665.0459332
-    },
-    {
-      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
-      "t": 1798061665.0459332
-    },
     {
       "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
       "t": 1798077238.7014842
@@ -338,6 +314,30 @@
     {
       "n": "Caneca Personalizada com Foto + Caixinha de Presente",
       "t": 1798310722.1368012
+    },
+    {
+      "n": "Bubble 18 Polegadas kit 10 + 10 bexigas 18 polegadas Látex Decore Com Criatividade",
+      "t": 1798324024.770556
+    },
+    {
+      "n": "Kit tag 70 unidades 3x1 Personalize ou Você é especial Acrílico espelhado",
+      "t": 1798324024.770556
+    },
+    {
+      "n": "Sandália Menina infantil tiras strass festa aniversario casamento Rosê Dourada Prata",
+      "t": 1798324024.770556
+    },
+    {
+      "n": "Kit 30 Laços/Lacinhos de Cetim Nº5 6x6cm para Doces, Embalagens e Festas",
+      "t": 1798324024.770556
+    },
+    {
+      "n": "Papel Kraft pardo especial  para Embalagem de presente e envio por correios",
+      "t": 1798324024.770556
+    },
+    {
+      "n": "Kit 10/25/50/100 Saco Saquinho Organza Tule 7x9 9x12 10x15 Lembrancinha Festa Casamento",
+      "t": 1798324024.770556
     }
   ],
   "credito": {
@@ -348,9 +348,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -1.0276923076923075,
-    "lembrancinhas": -1.6676923076923076,
-    "papelaria-e-personalizados": 2.0,
-    "eventos-especiais": -1.0615384615384615
+    "decoracao-de-festas": -0.7076923076923074,
+    "lembrancinhas": -1.3476923076923075,
+    "papelaria-e-personalizados": 1.0999999999999996,
+    "eventos-especiais": -0.8015384615384615
   }
 }
