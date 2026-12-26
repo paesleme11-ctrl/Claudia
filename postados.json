@@ -21,7 +21,7 @@
     "21297578652": 1795660043.1537814,
     "23193574821": 1795712491.1728003,
     "19697980846": 1795713649.9884887,
-    "22394343234": 1797978411.6381462,
+    "22394343234": 1798246788.9224806,
     "22392992790": 1795692551.341942,
     "50205584073": 1795713649.9884887,
     "23898566928": 1798077238.7014842,
@@ -47,7 +47,7 @@
     "22394194479": 1798043348.615703,
     "58252895508": 1796053603.1794798,
     "28757774227": 1797993611.2312703,
-    "23997248551": 1797978411.6381462,
+    "23997248551": 1798246788.9224806,
     "58200253216": 1798146680.9340994,
     "18397477770": 1798162084.6465638,
     "21099673727": 1798043348.615703,
@@ -68,7 +68,7 @@
     "23094534705": 1798127710.953122,
     "23294797242": 1798213080.86574,
     "19799027342": 1798146680.9340994,
-    "23499138848": 1797978411.6381462,
+    "23499138848": 1798246788.9224806,
     "22898190626": 1795897228.906205,
     "23893660973": 1798127710.953122,
     "23694692390": 1798146680.9340994,
@@ -77,8 +77,8 @@
     "57010443522": 1795915497.112053,
     "58218794720": 1797978411.6381462,
     "22798548499": 1798162084.6465638,
-    "23897985039": 1797960491.245368,
-    "23695181186": 1797960491.245368,
+    "23897985039": 1798246788.9224806,
+    "23695181186": 1798246788.9224806,
     "22391603998": 1798213080.86574,
     "58209958209": 1798061665.0459332,
     "48953210289": 1798061665.0459332,
@@ -97,7 +97,7 @@
     "58218344639": 1797627614.1710641,
     "22892923302": 1797993611.2312703,
     "58215974492": 1797639186.6486535,
-    "58256459079": 1797978411.6381462,
+    "58256459079": 1798246788.9224806,
     "20199843922": 1797960491.245368,
     "22693848980": 1797960491.245368,
     "58269034894": 1797695081.7227669,
@@ -119,32 +119,8 @@
     "18998115361": 1798077238.7014842,
     "21198286873": 1798231907.126952
   },
-  "last_dispatch": 1798231907.126952,
+  "last_dispatch": 1798246788.9224806,
   "recentes": [
-    {
-      "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
-      "t": 1797978411.6381462
-    },
-    {
-      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
-      "t": 1797978411.6381462
-    },
-    {
-      "n": "Rolo Bobina Embalagem A Vácuo com Ranhuras para Seladora a Vácuo",
-      "t": 1797978411.6381462
-    },
-    {
-      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "t": 1797978411.6381462
-    },
-    {
-      "n": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura Casamento Modelo Princesa",
-      "t": 1797978411.6381462
-    },
-    {
-      "n": "1 Display de Chão Totem Festa Personalizado Foto Mdf Toten para Festa LEIA A DESCRIÇÃO",
-      "t": 1797978411.6381462
-    },
     {
       "n": "5Pcs High Elastic Corda De Cabelo Larga Sem Costura-Laço Traço Para Rabo De Cavalo-Garotas Femininas-Faixa De Borracha Morandi Color-Toalhas Macias Estilo Coreano",
       "t": 1797993611.2312703
@@ -360,6 +336,30 @@
     {
       "n": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
       "t": 1798231907.126952
+    },
+    {
+      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
+      "t": 1798246788.9224806
+    },
+    {
+      "n": "Vestido Musa Suplex Premium Toque Macio Alta Qualidade Envio Imediato",
+      "t": 1798246788.9224806
+    },
+    {
+      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
+      "t": 1798246788.9224806
+    },
+    {
+      "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
+      "t": 1798246788.9224806
+    },
+    {
+      "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
+      "t": 1798246788.9224806
+    },
+    {
+      "n": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura Casamento Modelo Princesa",
+      "t": 1798246788.9224806
     }
   ],
   "credito": {
@@ -370,9 +370,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.6984615384615382,
-    "lembrancinhas": -1.3384615384615384,
-    "papelaria-e-personalizados": 0.5,
-    "eventos-especiais": -1.563076923076923
+    "decoracao-de-festas": -0.3784615384615382,
+    "lembrancinhas": -1.0184615384615383,
+    "papelaria-e-personalizados": 1.6,
+    "eventos-especiais": -2.0
   }
 }
