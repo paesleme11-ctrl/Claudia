@@ -3,7 +3,7 @@
     "20698275228": 1798162084.6465638,
     "23096150316": 1798310722.1368012,
     "22394343234": 1798246788.9224806,
-    "23898566928": 1798077238.7014842,
+    "23898566928": 1798384411.402008,
     "8083342653": 1798310722.1368012,
     "23598945466": 1798324024.770556,
     "22397976540": 1797437291.904072,
@@ -78,12 +78,12 @@
     "20199843922": 1798293889.1039836,
     "22693848980": 1798293889.1039836,
     "58269034894": 1797695081.7227669,
-    "23097628157": 1797993611.2312703,
-    "22794440615": 1797707970.6455343,
+    "23097628157": 1798384411.402008,
+    "22794440615": 1798384411.402008,
     "58201894802": 1798293889.1039836,
     "23993626299": 1797718801.8336036,
     "22698740586": 1798213080.86574,
-    "58206858086": 1797718801.8336036,
+    "58206858086": 1798384411.402008,
     "23194919656": 1798335890.9849348,
     "23498317667": 1797728936.9628737,
     "23693686267": 1798293889.1039836,
@@ -95,34 +95,12 @@
     "58262406409": 1798335890.9849348,
     "18998115361": 1798077238.7014842,
     "21198286873": 1798231907.126952,
-    "3000524244": 1798310722.1368012
+    "3000524244": 1798310722.1368012,
+    "58217830825": 1798384411.402008,
+    "23098380191": 1798384411.402008
   },
-  "last_dispatch": 1798335890.9849348,
+  "last_dispatch": 1798384411.402008,
   "recentes": [
-    {
-      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
-      "t": 1798077238.7014842
-    },
-    {
-      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
-      "t": 1798077238.7014842
-    },
-    {
-      "n": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
-      "t": 1798077238.7014842
-    },
-    {
-      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
-      "t": 1798077238.7014842
-    },
-    {
-      "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
-      "t": 1798077238.7014842
-    },
-    {
-      "n": "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm",
-      "t": 1798077238.7014842
-    },
     {
       "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
       "t": 1798127710.953122
@@ -362,6 +340,30 @@
     {
       "n": "Display De Chão Personalizado Com Foto MDF Totem Decoração Festa Aniversário",
       "t": 1798335890.9849348
+    },
+    {
+      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
+      "t": 1798384411.402008
+    },
+    {
+      "n": "Clutch Festa Luna Bolsa Feminina com Corrente Dourada para Casamento e Formatura",
+      "t": 1798384411.402008
+    },
+    {
+      "n": "1/5/10 Fios Luzes de Fada Led 2 ou 3 Metros com 3 Modos Fio de Cobre à Prova d’Água para Natal Festas e Casamentos",
+      "t": 1798384411.402008
+    },
+    {
+      "n": "Kit 10 Topos De Bolo Feliz Aniversário Decorativo Decoração Para Festa Bolos",
+      "t": 1798384411.402008
+    },
+    {
+      "n": "Saco Plástico PP Transparente Sem Aba 100un Saquinho Para Embalagem de Lembrancinhas Joias e Brindes",
+      "t": 1798384411.402008
+    },
+    {
+      "n": "6/12/18 Caixinhas para Sabonete Personalizada Com Mensagem na Tag",
+      "t": 1798384411.402008
     }
   ],
   "credito": {
@@ -372,9 +374,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.6769230769230767,
-    "lembrancinhas": -1.3169230769230769,
+    "decoracao-de-festas": -0.6461538461538461,
+    "lembrancinhas": -1.2861538461538462,
     "papelaria-e-personalizados": 1.0999999999999996,
-    "eventos-especiais": -0.8630769230769231
+    "eventos-especiais": -0.9246153846153846
   }
 }
