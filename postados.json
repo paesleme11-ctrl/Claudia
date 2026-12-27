@@ -8,10 +8,10 @@
     "23598945466": 1798324024.770556,
     "22397976540": 1797437291.904072,
     "20997808988": 1798162084.6465638,
-    "58204437244": 1798077238.7014842,
+    "58204437244": 1798401163.898804,
     "18799207815": 1798324024.770556,
     "22494456663": 1798213080.86574,
-    "21399231257": 1798077238.7014842,
+    "21399231257": 1798401163.898804,
     "23693984444": 1797707970.6455343,
     "44269262746": 1798162084.6465638,
     "24316708812": 1797334895.1692598,
@@ -19,8 +19,8 @@
     "22994443307": 1798324024.770556,
     "58203832002": 1797810685.9271276,
     "58262399646": 1798127710.953122,
-    "22893738408": 1798127710.953122,
-    "22692169272": 1798127710.953122,
+    "22893738408": 1798401163.898804,
+    "22692169272": 1798401163.898804,
     "22394194479": 1798310722.1368012,
     "58252895508": 1796053603.1794798,
     "28757774227": 1798293889.1039836,
@@ -34,9 +34,9 @@
     "19999604888": 1797258759.39628,
     "58210833588": 1798231907.126952,
     "58254264214": 1798231907.126952,
-    "22594240741": 1798077238.7014842,
+    "22594240741": 1798401163.898804,
     "55455746179": 1798324024.770556,
-    "23992747038": 1798077238.7014842,
+    "23992747038": 1798401163.898804,
     "40284503884": 1797540448.3266509,
     "22297280557": 1796748886.7649772,
     "58204736053": 1797593818.5208,
@@ -99,32 +99,8 @@
     "58217830825": 1798384411.402008,
     "23098380191": 1798384411.402008
   },
-  "last_dispatch": 1798384411.402008,
+  "last_dispatch": 1798401163.898804,
   "recentes": [
-    {
-      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "t": 1798127710.953122
-    },
-    {
-      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
-      "t": 1798127710.953122
-    },
-    {
-      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
-      "t": 1798127710.953122
-    },
-    {
-      "n": "Jogo de Talheres Inox Com Suporte Gaveteiro de Brinde Talher Premium Sortido Completo Sopa",
-      "t": 1798127710.953122
-    },
-    {
-      "n": "Adesivo Personalizado 4x4cm - Envio 24 Horas",
-      "t": 1798127710.953122
-    },
-    {
-      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
-      "t": 1798127710.953122
-    },
     {
       "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
       "t": 1798146680.9340994
@@ -364,6 +340,30 @@
     {
       "n": "6/12/18 Caixinhas para Sabonete Personalizada Com Mensagem na Tag",
       "t": 1798384411.402008
+    },
+    {
+      "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "t": 1798401163.898804
+    },
+    {
+      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
+      "t": 1798401163.898804
+    },
+    {
+      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
+      "t": 1798401163.898804
+    },
+    {
+      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
+      "t": 1798401163.898804
+    },
+    {
+      "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
+      "t": 1798401163.898804
+    },
+    {
+      "n": "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm",
+      "t": 1798401163.898804
     }
   ],
   "credito": {
@@ -374,9 +374,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.6461538461538461,
-    "lembrancinhas": -1.2861538461538462,
-    "papelaria-e-personalizados": 1.0999999999999996,
-    "eventos-especiais": -0.9246153846153846
+    "decoracao-de-festas": -0.326153846153846,
+    "lembrancinhas": 0.03384615384615386,
+    "papelaria-e-personalizados": -0.8000000000000003,
+    "eventos-especiais": -0.6646153846153846
   }
 }
