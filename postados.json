@@ -1,19 +1,19 @@
 {
   "postados": {
-    "20698275228": 1798162084.6465638,
+    "20698275228": 1798427891.6005967,
     "23096150316": 1798310722.1368012,
     "22394343234": 1798246788.9224806,
     "23898566928": 1798384411.402008,
     "8083342653": 1798310722.1368012,
     "23598945466": 1798324024.770556,
     "22397976540": 1797437291.904072,
-    "20997808988": 1798162084.6465638,
+    "20997808988": 1798427891.6005967,
     "58204437244": 1798401163.898804,
     "18799207815": 1798324024.770556,
     "22494456663": 1798213080.86574,
     "21399231257": 1798401163.898804,
     "23693984444": 1797707970.6455343,
-    "44269262746": 1798162084.6465638,
+    "44269262746": 1798427891.6005967,
     "24316708812": 1797334895.1692598,
     "43726111956": 1797437291.904072,
     "22994443307": 1798324024.770556,
@@ -47,7 +47,7 @@
     "19799027342": 1798414610.3782105,
     "23499138848": 1798246788.9224806,
     "22898190626": 1795897228.906205,
-    "23893660973": 1798127710.953122,
+    "23893660973": 1798427891.6005967,
     "23694692390": 1798146680.9340994,
     "22893480887": 1797540448.3266509,
     "22498844695": 1798414610.3782105,
@@ -61,7 +61,7 @@
     "48953210289": 1798324024.770556,
     "42508384555": 1798293889.1039836,
     "58216299411": 1797907911.5727859,
-    "23993635892": 1798162084.6465638,
+    "23993635892": 1798427891.6005967,
     "23392676801": 1798335890.9849348,
     "20298320431": 1796579064.5055127,
     "23994061112": 1798146680.9340994,
@@ -93,38 +93,14 @@
     "19398030304": 1797993611.2312703,
     "20099702470": 1798043348.615703,
     "58262406409": 1798335890.9849348,
-    "18998115361": 1798077238.7014842,
+    "18998115361": 1798427891.6005967,
     "21198286873": 1798231907.126952,
     "3000524244": 1798310722.1368012,
     "58217830825": 1798384411.402008,
     "23098380191": 1798384411.402008
   },
-  "last_dispatch": 1798414610.3782105,
+  "last_dispatch": 1798427891.6005967,
   "recentes": [
-    {
-      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "t": 1798162084.6465638
-    },
-    {
-      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
-      "t": 1798162084.6465638
-    },
-    {
-      "n": "50 Sacolas Plásticas - 16X20 / 20X30 / 25X35 / 30X40 / 40X50 - Boca de Palhaço / Alça Vazada - Loja",
-      "t": 1798162084.6465638
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1798162084.6465638
-    },
-    {
-      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
-      "t": 1798162084.6465638
-    },
-    {
-      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
-      "t": 1798162084.6465638
-    },
     {
       "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
       "t": 1798213080.86574
@@ -364,6 +340,30 @@
     {
       "n": "Jogo de Talheres Inox Com Suporte Gaveteiro de Brinde Talher Premium Sortido Completo Sopa",
       "t": 1798414610.3782105
+    },
+    {
+      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
+      "t": 1798427891.6005967
+    },
+    {
+      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
+      "t": 1798427891.6005967
+    },
+    {
+      "n": "50 Sacolas Plásticas - 16X20 / 20X30 / 25X35 / 30X40 / 40X50 - Boca de Palhaço / Alça Vazada - Loja",
+      "t": 1798427891.6005967
+    },
+    {
+      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
+      "t": 1798427891.6005967
+    },
+    {
+      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
+      "t": 1798427891.6005967
+    },
+    {
+      "n": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
+      "t": 1798427891.6005967
     }
   ],
   "credito": {
@@ -374,9 +374,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.29538461538461536,
-    "lembrancinhas": 0.06461538461538474,
-    "papelaria-e-personalizados": -0.8000000000000003,
-    "eventos-especiais": -0.7261538461538461
+    "decoracao-de-festas": 0.024615384615384706,
+    "lembrancinhas": -0.6153846153846152,
+    "papelaria-e-personalizados": -0.7000000000000002,
+    "eventos-especiais": -0.46615384615384614
   }
 }
