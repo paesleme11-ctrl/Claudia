@@ -8,10 +8,10 @@
     "23598945466": 1798594615.9781237,
     "22397976540": 1797437291.904072,
     "20997808988": 1798427891.6005967,
-    "58204437244": 1798401163.898804,
+    "58204437244": 1798686222.489394,
     "18799207815": 1798594615.9781237,
     "22494456663": 1798495980.0366564,
-    "21399231257": 1798401163.898804,
+    "21399231257": 1798686222.489394,
     "23693984444": 1797707970.6455343,
     "44269262746": 1798427891.6005967,
     "24316708812": 1797334895.1692598,
@@ -20,14 +20,14 @@
     "58203832002": 1797810685.9271276,
     "58262399646": 1798414610.3782105,
     "22893738408": 1798669720.6879752,
-    "22692169272": 1798401163.898804,
+    "22692169272": 1798686222.489394,
     "22394194479": 1798576879.9761744,
     "28757774227": 1798594615.9781237,
     "23997248551": 1798517710.3071365,
-    "58200253216": 1798414610.3782105,
+    "58200253216": 1798686222.489394,
     "18397477770": 1798495980.0366564,
     "21099673727": 1798310722.1368012,
-    "58203664210": 1798414610.3782105,
+    "58203664210": 1798686222.489394,
     "51815976773": 1798517710.3071365,
     "21697748986": 1797799441.6710696,
     "19999604888": 1797258759.39628,
@@ -64,7 +64,7 @@
     "45018389883": 1798495980.0366564,
     "58267614753": 1797960491.245368,
     "22899435597": 1797258759.39628,
-    "22494660390": 1798414610.3782105,
+    "22494660390": 1798686222.489394,
     "58252605065": 1798517710.3071365,
     "58206242355": 1798517710.3071365,
     "58218344639": 1797627614.1710641,
@@ -101,32 +101,8 @@
     "23394344010": 1798651236.5988941,
     "58217758961": 1798669720.6879752
   },
-  "last_dispatch": 1798669720.6879752,
+  "last_dispatch": 1798686222.489394,
   "recentes": [
-    {
-      "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-      "t": 1798414610.3782105
-    },
-    {
-      "n": "Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico",
-      "t": 1798414610.3782105
-    },
-    {
-      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
-      "t": 1798414610.3782105
-    },
-    {
-      "n": "100 Unidades de Saco Plástico Sem Aba Adesiva Transparente Resistente Premium Polipropileno",
-      "t": 1798414610.3782105
-    },
-    {
-      "n": "Topo de Bolo Casamento Noivado Acrílico Personalizado Iniciais Noivos Festa - Enviar iniciais",
-      "t": 1798414610.3782105
-    },
-    {
-      "n": "Jogo de Talheres Inox Com Suporte Gaveteiro de Brinde Talher Premium Sortido Completo Sopa",
-      "t": 1798414610.3782105
-    },
     {
       "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
       "t": 1798427891.6005967
@@ -342,6 +318,30 @@
     {
       "n": "6/12/18 Caixinhas para Sabonete Personalizada Com Mensagem na Tag",
       "t": 1798669720.6879752
+    },
+    {
+      "n": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+      "t": 1798686222.489394
+    },
+    {
+      "n": "1/5/10 Pcs Vela Led Eletrônica Amarela Linda Decorativa，Festa, Casamento, Decoração",
+      "t": 1798686222.489394
+    },
+    {
+      "n": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte",
+      "t": 1798686222.489394
+    },
+    {
+      "n": "100 Unidades de Saco Plástico Sem Aba Adesiva Transparente Resistente Premium Polipropileno",
+      "t": 1798686222.489394
+    },
+    {
+      "n": "Jogo de Talheres Inox Com Suporte Gaveteiro de Brinde Talher Premium Sortido Completo Sopa",
+      "t": 1798686222.489394
+    },
+    {
+      "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
+      "t": 1798686222.489394
     }
   ],
   "credito": {
@@ -352,9 +352,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.4892307692307696,
-    "lembrancinhas": 0.178461538461538,
-    "papelaria-e-personalizados": -0.8076923076923075,
-    "eventos-especiais": -0.6384615384615384
+    "decoracao-de-festas": -0.16923076923076952,
+    "lembrancinhas": -0.5015384615384619,
+    "papelaria-e-personalizados": -0.7076923076923074,
+    "eventos-especiais": -0.3784615384615384
   }
 }
