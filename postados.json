@@ -1,6 +1,6 @@
 {
   "postados": {
-    "20698275228": 1798427891.6005967,
+    "20698275228": 1798740713.839664,
     "23096150316": 1798576879.9761744,
     "22394343234": 1798517710.3071365,
     "23898566928": 1798651236.5988941,
@@ -15,7 +15,7 @@
     "23693984444": 1797707970.6455343,
     "44269262746": 1798427891.6005967,
     "24316708812": 1797334895.1692598,
-    "43726111956": 1797437291.904072,
+    "43726111956": 1798740713.839664,
     "22994443307": 1798324024.770556,
     "58203832002": 1797810685.9271276,
     "58262399646": 1798414610.3782105,
@@ -26,14 +26,14 @@
     "23997248551": 1798517710.3071365,
     "58200253216": 1798686222.489394,
     "18397477770": 1798495980.0366564,
-    "21099673727": 1798310722.1368012,
+    "21099673727": 1798740713.839664,
     "58203664210": 1798686222.489394,
     "51815976773": 1798517710.3071365,
     "21697748986": 1797799441.6710696,
     "19999604888": 1797258759.39628,
     "58210833588": 1798495980.0366564,
     "58254264214": 1798231907.126952,
-    "22594240741": 1798401163.898804,
+    "22594240741": 1798740713.839664,
     "55455746179": 1798594615.9781237,
     "23992747038": 1798401163.898804,
     "40284503884": 1797540448.3266509,
@@ -57,7 +57,7 @@
     "48953210289": 1798324024.770556,
     "42508384555": 1798576879.9761744,
     "58216299411": 1797907911.5727859,
-    "23993635892": 1798427891.6005967,
+    "23993635892": 1798740713.839664,
     "23392676801": 1798651236.5988941,
     "20298320431": 1796579064.5055127,
     "23994061112": 1798458877.3083506,
@@ -80,7 +80,7 @@
     "23993626299": 1797718801.8336036,
     "22698740586": 1798669720.6879752,
     "58206858086": 1798384411.402008,
-    "23194919656": 1798335890.9849348,
+    "23194919656": 1798740713.839664,
     "23498317667": 1797728936.9628737,
     "23693686267": 1798576879.9761744,
     "58262815625": 1798651236.5988941,
@@ -101,56 +101,8 @@
     "23394344010": 1798651236.5988941,
     "58217758961": 1798669720.6879752
   },
-  "last_dispatch": 1798686222.489394,
+  "last_dispatch": 1798740713.839664,
   "recentes": [
-    {
-      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "t": 1798427891.6005967
-    },
-    {
-      "n": "Pingente De Seda Tassel - 7.0 cm - Pacote com 10 / 50 / 100 unidades - Enfeite Decoração Casamento",
-      "t": 1798427891.6005967
-    },
-    {
-      "n": "50 Sacolas Plásticas - 16X20 / 20X30 / 25X35 / 30X40 / 40X50 - Boca de Palhaço / Alça Vazada - Loja",
-      "t": 1798427891.6005967
-    },
-    {
-      "n": "Kit Laços de Cetim nº 9  Laços Prontos para Lembrancinhas de Luxo Casamento, Festa e Batizado",
-      "t": 1798427891.6005967
-    },
-    {
-      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
-      "t": 1798427891.6005967
-    },
-    {
-      "n": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
-      "t": 1798427891.6005967
-    },
-    {
-      "n": "Sapatinho de bebê - Sapatilha Boneca Feminina Batizado",
-      "t": 1798458877.3083506
-    },
-    {
-      "n": "KIT COM ATE 50 PLACAS RIPADAS EM MDF REVESTIMENTO DE PAREDE 3D AUTO COLANTE",
-      "t": 1798458877.3083506
-    },
-    {
-      "n": "Cavalete para placa de recepção casamento evento festa aniversario",
-      "t": 1798458877.3083506
-    },
-    {
-      "n": "Iniciais Frente Do Bolo Topo Casamento Acrílico Espelhado Luxo",
-      "t": 1798458877.3083506
-    },
-    {
-      "n": "Adesivo Personalizado 4x4cm - Envio 24 Horas",
-      "t": 1798458877.3083506
-    },
-    {
-      "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
-      "t": 1798458877.3083506
-    },
     {
       "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
       "t": 1798495980.0366564
@@ -342,6 +294,30 @@
     {
       "n": "Insulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros",
       "t": 1798686222.489394
+    },
+    {
+      "n": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
+      "t": 1798740713.839664
+    },
+    {
+      "n": "30 cx Mini Giz de Cera 5 Cores P/ Kit Festa Lembrancinha Artesanato Infantil",
+      "t": 1798740713.839664
+    },
+    {
+      "n": "Adesivo Osascorte e Cordão Chaveiro para Moto Carro",
+      "t": 1798740713.839664
+    },
+    {
+      "n": "50 Sacolas Plásticas - 16X20 / 20X30 / 25X35 / 30X40 / 40X50 - Boca de Palhaço / Alça Vazada - Loja",
+      "t": 1798740713.839664
+    },
+    {
+      "n": "Display De Chão Personalizado Com Foto MDF Totem Decoração Festa Aniversário",
+      "t": 1798740713.839664
+    },
+    {
+      "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
+      "t": 1798740713.839664
     }
   ],
   "credito": {
@@ -352,9 +328,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.16923076923076952,
-    "lembrancinhas": -0.5015384615384619,
-    "papelaria-e-personalizados": -0.7076923076923074,
-    "eventos-especiais": -0.3784615384615384
+    "decoracao-de-festas": -0.8492307692307695,
+    "lembrancinhas": -0.18153846153846187,
+    "papelaria-e-personalizados": -0.6076923076923073,
+    "eventos-especiais": -0.1184615384615384
   }
 }
