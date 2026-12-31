@@ -10,7 +10,7 @@
     "20997808988": 1798427891.6005967,
     "58204437244": 1798686222.489394,
     "18799207815": 1798594615.9781237,
-    "22494456663": 1798495980.0366564,
+    "22494456663": 1798760654.910216,
     "21399231257": 1798686222.489394,
     "23693984444": 1797707970.6455343,
     "44269262746": 1798427891.6005967,
@@ -25,17 +25,17 @@
     "28757774227": 1798594615.9781237,
     "23997248551": 1798517710.3071365,
     "58200253216": 1798686222.489394,
-    "18397477770": 1798495980.0366564,
+    "18397477770": 1798760654.910216,
     "21099673727": 1798740713.839664,
     "58203664210": 1798686222.489394,
     "51815976773": 1798517710.3071365,
     "21697748986": 1797799441.6710696,
     "19999604888": 1797258759.39628,
-    "58210833588": 1798495980.0366564,
+    "58210833588": 1798760654.910216,
     "58254264214": 1798231907.126952,
     "22594240741": 1798740713.839664,
     "55455746179": 1798594615.9781237,
-    "23992747038": 1798401163.898804,
+    "23992747038": 1798760654.910216,
     "40284503884": 1797540448.3266509,
     "22297280557": 1796748886.7649772,
     "58204736053": 1797593818.5208,
@@ -44,10 +44,10 @@
     "23294797242": 1798495980.0366564,
     "19799027342": 1798414610.3782105,
     "23499138848": 1798548564.9746947,
-    "23893660973": 1798427891.6005967,
+    "23893660973": 1798760654.910216,
     "23694692390": 1798458877.3083506,
     "22893480887": 1797540448.3266509,
-    "22498844695": 1798414610.3782105,
+    "22498844695": 1798760654.910216,
     "58218794720": 1798335890.9849348,
     "22798548499": 1798517710.3071365,
     "23897985039": 1798246788.9224806,
@@ -101,32 +101,8 @@
     "23394344010": 1798651236.5988941,
     "58217758961": 1798669720.6879752
   },
-  "last_dispatch": 1798740713.839664,
+  "last_dispatch": 1798760654.910216,
   "recentes": [
-    {
-      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
-      "t": 1798495980.0366564
-    },
-    {
-      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
-      "t": 1798495980.0366564
-    },
-    {
-      "n": "VESTIDO COM FENDA LONGO PARA CASAMENTO, MADRINHAS, FESTA E FORMATURAS",
-      "t": 1798495980.0366564
-    },
-    {
-      "n": "Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banheiro Pia Cozinha Lixeira 40 Sacos por Rolo",
-      "t": 1798495980.0366564
-    },
-    {
-      "n": "Sapatilha Infantil Menina Batizado Branca Daminha Festa Casamento Confortável Antiderrapante Leve Feminina 20 ao 34",
-      "t": 1798495980.0366564
-    },
-    {
-      "n": "Kit de Até 50 Caixinha Acrílica Transparente 4x4 5X5 Kit Lembrancinha Festa Personalizado",
-      "t": 1798495980.0366564
-    },
     {
       "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
       "t": 1798517710.3071365
@@ -318,6 +294,30 @@
     {
       "n": "20/30/50 Etiqueta Personalizada em Acrílico Espelhado croche lembrancinha presente",
       "t": 1798740713.839664
+    },
+    {
+      "n": "20 a 100 Unidades - Chaveiro Personalizado Acrílico Espelhado com Logo Brinde Lembrancinha Festa Natal",
+      "t": 1798760654.910216
+    },
+    {
+      "n": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
+      "t": 1798760654.910216
+    },
+    {
+      "n": "Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico",
+      "t": 1798760654.910216
+    },
+    {
+      "n": "VESTIDO COM FENDA LONGO PARA CASAMENTO, MADRINHAS, FESTA E FORMATURAS",
+      "t": 1798760654.910216
+    },
+    {
+      "n": "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm",
+      "t": 1798760654.910216
+    },
+    {
+      "n": "Adesivo PISO 36 PEÇAS 5㎡ Régua De Ajuste De Piso De Vinil Etiqueta Lavável De Madeira Autoadesiva 91cm x 15cm",
+      "t": 1798760654.910216
     }
   ],
   "credito": {
@@ -328,9 +328,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.8492307692307695,
-    "lembrancinhas": -0.18153846153846187,
-    "papelaria-e-personalizados": -0.6076923076923073,
-    "eventos-especiais": -0.1184615384615384
+    "decoracao-de-festas": -0.5292307692307694,
+    "lembrancinhas": 0.1384615384615382,
+    "papelaria-e-personalizados": -0.5076923076923072,
+    "eventos-especiais": -0.8584615384615384
   }
 }
