@@ -2,7 +2,7 @@
   "postados": {
     "20698275228": 1798740713.839664,
     "23096150316": 1798576879.9761744,
-    "22394343234": 1798517710.3071365,
+    "22394343234": 1798806628.1247787,
     "23898566928": 1798651236.5988941,
     "8083342653": 1798576879.9761744,
     "23598945466": 1798594615.9781237,
@@ -18,7 +18,7 @@
     "43726111956": 1798740713.839664,
     "22994443307": 1798324024.770556,
     "58203832002": 1798776181.2480762,
-    "58262399646": 1798414610.3782105,
+    "58262399646": 1798806628.1247787,
     "22893738408": 1798669720.6879752,
     "22692169272": 1798686222.489394,
     "22394194479": 1798576879.9761744,
@@ -28,7 +28,7 @@
     "18397477770": 1798760654.910216,
     "21099673727": 1798740713.839664,
     "58203664210": 1798686222.489394,
-    "51815976773": 1798517710.3071365,
+    "51815976773": 1798806628.1247787,
     "21697748986": 1797799441.6710696,
     "19999604888": 1797258759.39628,
     "58210833588": 1798760654.910216,
@@ -49,7 +49,7 @@
     "22893480887": 1797540448.3266509,
     "22498844695": 1798760654.910216,
     "58218794720": 1798776181.2480762,
-    "22798548499": 1798517710.3071365,
+    "22798548499": 1798806628.1247787,
     "23897985039": 1798246788.9224806,
     "23695181186": 1798548564.9746947,
     "22391603998": 1798213080.86574,
@@ -60,13 +60,13 @@
     "23993635892": 1798740713.839664,
     "23392676801": 1798651236.5988941,
     "20298320431": 1796579064.5055127,
-    "23994061112": 1798458877.3083506,
+    "23994061112": 1798806628.1247787,
     "45018389883": 1798495980.0366564,
     "58267614753": 1797960491.245368,
     "22899435597": 1797258759.39628,
     "22494660390": 1798686222.489394,
     "58252605065": 1798517710.3071365,
-    "58206242355": 1798517710.3071365,
+    "58206242355": 1798806628.1247787,
     "58218344639": 1797627614.1710641,
     "22892923302": 1798651236.5988941,
     "58215974492": 1798310722.1368012,
@@ -101,32 +101,8 @@
     "23394344010": 1798651236.5988941,
     "58217758961": 1798669720.6879752
   },
-  "last_dispatch": 1798776181.2480762,
+  "last_dispatch": 1798806628.1247787,
   "recentes": [
-    {
-      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "t": 1798517710.3071365
-    },
-    {
-      "n": "Kit com 2/5/10/20 Fio de Fada 2 Metros Led Para Decoração Festa Natal Arte Presente Ambiente Decorado Charme Baterias",
-      "t": 1798517710.3071365
-    },
-    {
-      "n": "Porta Ampolas - Proteção Reforçada e Portátil Segura + Brinde Tirze",
-      "t": 1798517710.3071365
-    },
-    {
-      "n": "50 Adesivos no Vinil Transparente para Potes Organizadores Temperos Mantimentos Organizador 5x3cm",
-      "t": 1798517710.3071365
-    },
-    {
-      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
-      "t": 1798517710.3071365
-    },
-    {
-      "n": "Cortina Metalizada para Festa 2x1m Painel Decorativo Fundo Fotográfico Aniversário Chá de Bebê",
-      "t": 1798517710.3071365
-    },
     {
       "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
       "t": 1798548564.9746947
@@ -342,6 +318,30 @@
     {
       "n": "Impressão em Folha DTF UV Adesivos Tamanhos A3, A4 e Metro 28x100cm envio em 24H",
       "t": 1798776181.2480762
+    },
+    {
+      "n": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
+      "t": 1798806628.1247787
+    },
+    {
+      "n": "Letreiro Nome Personalizado Decorativo Infantil Chá de Bebe Filho de Mesa e Estante - Envie O Nome Desejado Pelo Chat",
+      "t": 1798806628.1247787
+    },
+    {
+      "n": "Cortina Metalizada para Festa 2x1m Painel Decorativo Fundo Fotográfico Aniversário Chá de Bebê",
+      "t": 1798806628.1247787
+    },
+    {
+      "n": "Porta Ampolas - Proteção Reforçada e Portátil Segura + Brinde Tirze",
+      "t": 1798806628.1247787
+    },
+    {
+      "n": "100 Adesivo Personalizado Etiqueta Transparente com estampa Metalizada Dourada ou Prata 3,4,5mm",
+      "t": 1798806628.1247787
+    },
+    {
+      "n": "Sapatinho de bebê - Sapatilha Boneca Feminina Batizado",
+      "t": 1798806628.1247787
     }
   ],
   "credito": {
@@ -352,9 +352,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.20923076923076933,
-    "lembrancinhas": -0.5415384615384617,
-    "papelaria-e-personalizados": -0.40769230769230713,
-    "eventos-especiais": -0.5984615384615384
+    "decoracao-de-festas": -0.8892307692307693,
+    "lembrancinhas": -0.22153846153846168,
+    "papelaria-e-personalizados": 0.692307692307693,
+    "eventos-especiais": -1.3384615384615384
   }
 }
