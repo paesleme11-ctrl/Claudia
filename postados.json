@@ -70,7 +70,7 @@
     "58218344639": 1797627614.1710641,
     "22892923302": 1798651236.5988941,
     "58215974492": 1798310722.1368012,
-    "58256459079": 1798548564.9746947,
+    "58256459079": 1798835369.4855232,
     "20199843922": 1798669720.6879752,
     "22693848980": 1798293889.1039836,
     "58269034894": 1797695081.7227669,
@@ -79,54 +79,31 @@
     "58201894802": 1798576879.9761744,
     "23993626299": 1797718801.8336036,
     "22698740586": 1798669720.6879752,
-    "58206858086": 1798384411.402008,
+    "58206858086": 1798835369.4855232,
     "23194919656": 1798740713.839664,
     "23498317667": 1797728936.9628737,
     "23693686267": 1798576879.9761744,
     "58262815625": 1798651236.5988941,
     "41881390443": 1798495980.0366564,
     "58202325443": 1798548564.9746947,
-    "19398030304": 1798548564.9746947,
+    "19398030304": 1798835369.4855232,
     "20099702470": 1798043348.615703,
     "58262406409": 1798335890.9849348,
-    "18998115361": 1798427891.6005967,
+    "18998115361": 1798835369.4855232,
     "21198286873": 1798231907.126952,
     "3000524244": 1798594615.9781237,
     "58217830825": 1798669720.6879752,
     "23098380191": 1798384411.402008,
     "23097700113": 1798458877.3083506,
     "45855512562": 1798458877.3083506,
-    "58207973794": 1798458877.3083506,
+    "58207973794": 1798835369.4855232,
     "23094304462": 1798548564.9746947,
     "23394344010": 1798651236.5988941,
-    "58217758961": 1798669720.6879752
+    "58217758961": 1798669720.6879752,
+    "58213363591": 1798835369.4855232
   },
-  "last_dispatch": 1798806628.1247787,
+  "last_dispatch": 1798835369.4855232,
   "recentes": [
-    {
-      "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
-      "t": 1798548564.9746947
-    },
-    {
-      "n": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura Casamento Modelo Princesa",
-      "t": 1798548564.9746947
-    },
-    {
-      "n": "Kit Com  5 é 10 petisqueira barquinha canoa petiscos churrasco festa frios para servir amendoim caldo branca",
-      "t": 1798548564.9746947
-    },
-    {
-      "n": "Caneca Personalizada Porcelana 320ml 1 Unidade com Sua Arte Logo ou Frase Presente Lembrancinha Acompanha Caixinha",
-      "t": 1798548564.9746947
-    },
-    {
-      "n": "Inflador Elétrico de Balões Bexigas 110v/220v Festa Ornamentação Bomba de Encher Bola de Festas，com 2 Bicos，Bomba infláv",
-      "t": 1798548564.9746947
-    },
-    {
-      "n": "KIT 100 UNHAS POSTIÇAS AMENDOADA NATURAL REALISTA + BRINDE ESPECIAL",
-      "t": 1798548564.9746947
-    },
     {
       "n": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
       "t": 1798576879.9761744
@@ -342,6 +319,30 @@
     {
       "n": "Sapatinho de bebê - Sapatilha Boneca Feminina Batizado",
       "t": 1798806628.1247787
+    },
+    {
+      "n": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura Casamento Modelo Princesa",
+      "t": 1798835369.4855232
+    },
+    {
+      "n": "Kit 10 Topos De Bolo Feliz Aniversário Decorativo Decoração Para Festa Bolos",
+      "t": 1798835369.4855232
+    },
+    {
+      "n": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
+      "t": 1798835369.4855232
+    },
+    {
+      "n": "Iniciais Frente Do Bolo Topo Casamento Acrílico Espelhado Luxo",
+      "t": 1798835369.4855232
+    },
+    {
+      "n": "KIT 100 UNHAS POSTIÇAS AMENDOADA NATURAL REALISTA + BRINDE ESPECIAL",
+      "t": 1798835369.4855232
+    },
+    {
+      "n": "kit Velas Perfumadas Aromáticas na Latinha - Chá de Bebê - Chá Fraldas - Chá Revelação - Nascimento",
+      "t": 1798835369.4855232
     }
   ],
   "credito": {
@@ -352,9 +353,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.8892307692307693,
-    "lembrancinhas": -0.22153846153846168,
+    "decoracao-de-festas": -0.8584615384615386,
+    "lembrancinhas": -0.19076923076923102,
     "papelaria-e-personalizados": 0.692307692307693,
-    "eventos-especiais": -1.3384615384615384
+    "eventos-especiais": -1.4
   }
 }
