@@ -3,7 +3,7 @@
     "20698275228": 1798740713.839664,
     "23096150316": 1798854010.9684145,
     "22394343234": 1798806628.1247787,
-    "23898566928": 1798651236.5988941,
+    "23898566928": 1798922215.450035,
     "8083342653": 1798854010.9684145,
     "23598945466": 1798854010.9684145,
     "22397976540": 1797437291.904072,
@@ -55,10 +55,10 @@
     "22391603998": 1798213080.86574,
     "58209958209": 1798905033.1733835,
     "48953210289": 1798324024.770556,
-    "42508384555": 1798576879.9761744,
+    "42508384555": 1798922215.450035,
     "58216299411": 1797907911.5727859,
     "23993635892": 1798740713.839664,
-    "23392676801": 1798651236.5988941,
+    "23392676801": 1798922215.450035,
     "20298320431": 1796579064.5055127,
     "23994061112": 1798806628.1247787,
     "45018389883": 1798495980.0366564,
@@ -68,7 +68,7 @@
     "58252605065": 1798905033.1733835,
     "58206242355": 1798806628.1247787,
     "58218344639": 1797627614.1710641,
-    "22892923302": 1798651236.5988941,
+    "22892923302": 1798922215.450035,
     "58215974492": 1798310722.1368012,
     "58256459079": 1798835369.4855232,
     "20199843922": 1798669720.6879752,
@@ -76,7 +76,7 @@
     "58269034894": 1797695081.7227669,
     "23097628157": 1798651236.5988941,
     "22794440615": 1798669720.6879752,
-    "58201894802": 1798576879.9761744,
+    "58201894802": 1798922215.450035,
     "23993626299": 1797718801.8336036,
     "22698740586": 1798669720.6879752,
     "58206858086": 1798835369.4855232,
@@ -85,7 +85,7 @@
     "23693686267": 1798905033.1733835,
     "58262815625": 1798651236.5988941,
     "41881390443": 1798495980.0366564,
-    "58202325443": 1798548564.9746947,
+    "58202325443": 1798922215.450035,
     "19398030304": 1798835369.4855232,
     "20099702470": 1798043348.615703,
     "58262406409": 1798335890.9849348,
@@ -102,32 +102,8 @@
     "58217758961": 1798669720.6879752,
     "58213363591": 1798835369.4855232
   },
-  "last_dispatch": 1798905033.1733835,
+  "last_dispatch": 1798922215.450035,
   "recentes": [
-    {
-      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
-      "t": 1798651236.5988941
-    },
-    {
-      "n": "Balão Redondo 5, 9 e 16 Polegadas - Pic Pic – Bexiga Coloridos Premium Decorativos para Festa",
-      "t": 1798651236.5988941
-    },
-    {
-      "n": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
-      "t": 1798651236.5988941
-    },
-    {
-      "n": "Vestido Longo  Feminino  Duna Premium Eventos Casual Festa Formatura Confortable Elegante",
-      "t": 1798651236.5988941
-    },
-    {
-      "n": "Saco Plástico PP Transparente Sem Aba 100un Saquinho Para Embalagem de Lembrancinhas Joias e Brindes",
-      "t": 1798651236.5988941
-    },
-    {
-      "n": "Mini Fotos Com Brinde Envio 12 Horas Presentes Capinha de Celular Marca Jojo Ano Novo",
-      "t": 1798651236.5988941
-    },
     {
       "n": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
       "t": 1798669720.6879752
@@ -343,6 +319,30 @@
     {
       "n": "1/5/8 Peças  Fios De Fada 2 Metros Led Para DecoraçãO",
       "t": 1798905033.1733835
+    },
+    {
+      "n": "Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32cm",
+      "t": 1798922215.450035
+    },
+    {
+      "n": "Vestido Barrado Manga Infantil Menina Estampado Casual Festa Luxo 4 a 12 Anos",
+      "t": 1798922215.450035
+    },
+    {
+      "n": "1 Display de Chão Totem Festa Personalizado Foto Mdf Toten para Festa LEIA A DESCRIÇÃO",
+      "t": 1798922215.450035
+    },
+    {
+      "n": "Balão Redondo 5, 9 e 16 Polegadas - Pic Pic – Bexiga Coloridos Premium Decorativos para Festa",
+      "t": 1798922215.450035
+    },
+    {
+      "n": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
+      "t": 1798922215.450035
+    },
+    {
+      "n": "Kit Com  5 é 10 petisqueira barquinha canoa petiscos churrasco festa frios para servir amendoim caldo branca",
+      "t": 1798922215.450035
     }
   ],
   "credito": {
@@ -353,9 +353,9 @@
     "roupas": -0.35747899159664,
     "casa-e-decoracao": 0.06823529411764584,
     "eletrodomesticos": 0.268235294117646,
-    "decoracao-de-festas": -0.21846153846153848,
+    "decoracao-de-festas": -1.1486940966010732,
     "lembrancinhas": -0.5507692307692309,
     "papelaria-e-personalizados": 0.8923076923076931,
-    "eventos-especiais": -1.88
+    "eventos-especiais": -0.9497674418604651
   }
 }
